@@ -1,33 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
-  
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Martí Mira - Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  
-  <!-- Favicon con tu logo personalizado -->
-  <link rel="icon" type="image/svg+xml" href="img/logoMMV.png">
-
+  <link rel="icon" type="image/png" href="img/logoMMV.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Cursor personalitzat -->
-<canvas id="cursor-canvas"></canvas>
-<div class="star-cursor-dot"></div>
+  <!-- Cursor personalitzat -->
+  <canvas id="cursor-canvas"></canvas>
+  <div class="star-cursor-dot"></div>
 
   <!-- Navigation Bar -->
   <header>
     <nav class="navbar">
-      <a href="#about-me" class="logo-link">
-      <img src="img/logoMMV.png" alt="MMV Logo" class="nav-logo">
-      <div class="logo">MARTÍ MIRA VÁZQUEZ</div>
-     </a>
-      
+      <a href="#about" class="logo-link">
+        <img src="img/logoMMV.png" alt="MMV Logo" class="nav-logo">
+        <div class="logo">MARTÍ MIRA VÁZQUEZ</div>
+      </a>
+
       <ul class="nav-links">
-        <li><a href="#about-me">About Me</a></li>
+        <li><a href="#about">About Me</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -35,188 +30,162 @@
     </nav>
   </header>
 
-<!-- Hero Section -->
+  <!-- Hero Section -->
   <section class="hero">
     <img src="img/HERO.png" alt="Martí Mira Vázquez — Game Designer Portfolio" class="hero-img">
   </section>
 
-<!-- Sección About Me -->
-<section id="about" class="section about-hero">
-  <div class="about-hero-card">
-    
-    <!-- Columna de texto -->
-    <div class="about-hero-content">
-      <h1 class="about-hero-title"><strong>HI!</strong> I'M MARTÍ</h1>
-      
-      <p class="about-hero-desc">
-        Videogame Design and Development student specializing in <strong>Level Design, 3D Art, and UI/UX Design</strong>. 
-On the artistic and design side, my focus is on digital sculpting, high-to-low poly modeling, PBR texturing, and crafting intuitive, visually cohesive UI/UX player experiences. 
-On the technical side, I handle asset optimization, scene staging, and mechanics implementation across <strong>Unity and Unreal Engine</strong>.
-      </p>
+  <!-- About Me Section -->
+  <section id="about" class="section about-hero">
+    <div class="about-hero-card">
+      <div class="about-hero-content">
+        <h1 class="about-hero-title"><strong>HI!</strong> I'M MARTÍ</h1>
 
-      <!-- Dades complementàries ràpides -->
-      <div class="about-meta-grid">
-        <div class="about-meta-item">
-          <span class="meta-label">Location:</span>
-          <span class="meta-val">Barcelona, Spain </span>
+        <p class="about-hero-desc">
+          Videogame Design and Development student specializing in <strong>Level Design, 3D Art, and UI/UX Design</strong>.
+          On the artistic and design side, my focus is on digital sculpting, high-to-low poly modeling, PBR texturing, and crafting intuitive, visually cohesive UI/UX player experiences.
+          On the technical side, I handle asset optimization, scene staging, and mechanics implementation across <strong>Unity and Unreal Engine</strong>.
+        </p>
+
+        <div class="about-meta-grid">
+          <div class="about-meta-item">
+            <span class="meta-label">Location:</span>
+            <span class="meta-val">Barcelona, Spain</span>
+          </div>
+          <div class="about-meta-item">
+            <span class="meta-label">Status:</span>
+            <span class="meta-val">Available for Internship</span>
+          </div>
+          <div class="about-meta-item">
+            <span class="meta-label">Languages:</span>
+            <span class="meta-val">Catalan, Spanish, English</span>
+          </div>
         </div>
-        <div class="about-meta-item">
-          <span class="meta-label">Status:</span>
-          <span class="meta-val">Available for Internship </span>
-        </div>
-        <div class="about-meta-item">
-          <span class="meta-label">Languages:</span>
-          <span class="meta-val">Catalan, Spanish, English</span>
+
+        <div class="about-actions">
+          <a href="mailto:martiwp05@gmail.com" class="btn-about btn-about-email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>martiwp05@gmail.com</span>
+          </a>
+
+          <a href="doc/CV.pdf" download="CV_Marti_Mira.pdf" class="btn-about btn-about-cv">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download CV</span>
+          </a>
         </div>
       </div>
 
-      <!-- Botons d'acció: Email i Descarregar CV -->
-      <div class="about-actions">
-        <a href="mailto:martiwp05@gmail.com" class="btn-about btn-about-email">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-            <polyline points="22,6 12,13 2,6"></polyline>
-          </svg>
-          <span>martiwp05@gmail.com</span>
-        </a>
-
-        <a href="doc/CV.pdf" download="CV_Marti_Mira.pdf" class="btn-about btn-about-cv">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          <span>Download CV</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- Columna de la fotografía con bordes redondeados -->
-    <div class="about-hero-image-wrapper">
-      <img src="img/foto.png" alt="Martí Mira" class="about-hero-img">
-    </div>
-
-  </div>
-</section>
-
- <!-- Skills / Tools Carousel -->
-  <section id="skills" class="section">
-    <h2>SKILLS & TOOLS</h2>
-    <div class="skills-carousel">
-      <div class="skills-track">
-
-        <!-- 1. Visual Studio -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" class="skill-icon">
-          <p>Visual Studio</p>
-        </div>
-
-        <!-- 2. VS Code -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-icon">
-          <p>VS Code</p>
-        </div>
-
-        <!-- 3. Maya -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maya/maya-original.svg" alt="Maya" class="skill-icon">
-          <p>Maya</p>
-        </div>
-
-        <!-- 4. ZBrush -->
-        <div class="skill-card">
-          <img src="img/zbrush-logo.png" alt="ZBrush" class="skill-icon">
-          <p>ZBrush</p>
-        </div>
-
-        <!-- 5. Substance Painter -->
-        <div class="skill-card">
-          <img src="img/substance.png" alt="Substance Painter" class="skill-icon">
-          <p>Substance Painter</p>
-        </div>
-
-        <!-- 6. Photoshop -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop" class="skill-icon">
-          <p>Photoshop</p>
-        </div>
-
-         <!-- 7. Figma -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="skill-icon">
-          <p>Figma</p>
-        </div>
-
-        <!-- 8. Unity -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" alt="Unity" class="skill-icon">
-          <p>Unity</p>
-        </div>
-
-        <!-- 9. Unreal Engine -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" alt="Unreal Engine" class="skill-icon">
-          <p>Unreal</p>
-        </div>
-
-        <!-- 10. HTML5 -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48">
-          <p>HTML5</p>
-        </div>
-
-        <!-- CÒPIA EXACTA PER AL BUCLE INFINIT -->
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" class="skill-icon">
-          <p>Visual Studio</p>
-        </div>
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-icon">
-          <p>VS Code</p>
-        </div>
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maya/maya-original.svg" alt="Maya" class="skill-icon">
-          <p>Maya</p>
-        </div>
-        <div class="skill-card">
-          <img src="img/zbrush-logo.png" alt="ZBrush" class="skill-icon">
-          <p>ZBrush</p>
-        </div>
-        <div class="skill-card">
-          <img src="img/substance.png" alt="Substance Painter" class="skill-icon">
-          <p>Substance Painter</p>
-        </div>
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop" class="skill-icon">
-          <p>Photoshop</p>
-        </div>
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="skill-icon">
-          <p>Figma</p>
-        </div>
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" alt="Unity" class="skill-icon">
-          <p>Unity</p>
-        </div>
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" alt="Unreal Engine" class="skill-icon">
-          <p>Unreal</p>
-        </div>
-        <div class="skill-card">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48">
-          <p>HTML5</p>
-        </div>
-
+      <div class="about-hero-image-wrapper">
+        <img src="img/foto.png" alt="Martí Mira" class="about-hero-img">
       </div>
     </div>
   </section>
 
-<!-- Projects Section -->
+  <!-- Skills / Tools Carousel -->
+  <section id="skills" class="section">
+    <h2>SKILLS & TOOLS</h2>
+    <div class="skills-carousel">
+      <div class="skills-track">
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" class="skill-icon">
+          <p>Visual Studio</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-icon">
+          <p>VS Code</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maya/maya-original.svg" alt="Maya" class="skill-icon">
+          <p>Maya</p>
+        </div>
+        <div class="skill-card">
+          <img src="img/zbrush-logo.png" alt="ZBrush" class="skill-icon">
+          <p>ZBrush</p>
+        </div>
+        <div class="skill-card">
+          <img src="img/substance.png" alt="Substance Painter" class="skill-icon">
+          <p>Substance Painter</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop" class="skill-icon">
+          <p>Photoshop</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="skill-icon">
+          <p>Figma</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" alt="Unity" class="skill-icon">
+          <p>Unity</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" alt="Unreal Engine" class="skill-icon">
+          <p>Unreal</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-icon">
+          <p>HTML5</p>
+        </div>
+
+        <!-- Còpia per al bucle infinit -->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" class="skill-icon">
+          <p>Visual Studio</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-icon">
+          <p>VS Code</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maya/maya-original.svg" alt="Maya" class="skill-icon">
+          <p>Maya</p>
+        </div>
+        <div class="skill-card">
+          <img src="img/zbrush-logo.png" alt="ZBrush" class="skill-icon">
+          <p>ZBrush</p>
+        </div>
+        <div class="skill-card">
+          <img src="img/substance.png" alt="Substance Painter" class="skill-icon">
+          <p>Substance Painter</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" alt="Photoshop" class="skill-icon">
+          <p>Photoshop</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="skill-icon">
+          <p>Figma</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" alt="Unity" class="skill-icon">
+          <p>Unity</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg" alt="Unreal Engine" class="skill-icon">
+          <p>Unreal</p>
+        </div>
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-icon">
+          <p>HTML5</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
   <section id="projects" class="section">
-     <!-- Graella dels 3 Projectes Principals -->
     <h2>PROJECTS</h2>
+
+    <!-- 3 Projectes Principals -->
     <div class="grid-projectes">
- <!-- 1. ESTIK -->
+      <!-- 1. ESTIK -->
       <article class="project-card" onclick="openProjectModal('ESTIK')">
         <div class="project-img-wrapper">
           <img src="img/ESTIK/Logo.png" alt="ESTIK" class="project-img">
@@ -225,68 +194,53 @@ On the technical side, I handle asset optimization, scene staging, and mechanics
         </div>
         <div class="project-content">
           <h3>ESTIK</h3>
-
-          <!-- Insígnia nominació -->
           <div class="project-award-card">
             <img src="img/ludi.png" alt="Premis Ludi" class="award-logo">
-            <img src="img/larian.png" alt="LarianStudios" class="award-logo">
-
+            <img src="img/larian.png" alt="Larian Studios" class="award-logo">
             <div class="award-text">
               <span class="award-badge-title">Nominee: Larian Studios for maximum creativity</span>
               <span class="award-event">Premis Ludi 2026</span>
             </div>
           </div>
-
           <p class="project-desc">
-            ESTIK is an action and skill video game inspired by field hockey, where the player must overcome a series of dynamic levels. 
-            The goal of each stage is to guide the ball into the goal while overcoming a wide variety of environmental 
+            ESTIK is an action and skill video game inspired by field hockey, where the player must overcome a series of dynamic levels.
+            The goal of each stage is to guide the ball into the goal while overcoming a wide variety of environmental
             obstacles and challenges that will test the player's precision, trajectory calculation, and mental agility.
-            
-
           </p>
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('ESTIK')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('ESTIK')">View Project</button>
           </div>
         </div>
       </article>
-        <!-- 2. Son of Ithaca Project Card -->
+
+      <!-- 2. Son of Ithaca -->
       <article class="project-card" onclick="openProjectModal('sonOfIthaca')">
         <div class="project-img-wrapper">
           <img src="img/SonOfithaca/logo.png" alt="Son of Ithaca" class="project-img">
-          <video class="project-card-video" src="vid/SonOfIthaca.mp4" muted loop playsinline preload="metadata"></video>         
-
+          <video class="project-card-video" src="vid/SonOfIthaca.mp4" muted loop playsinline preload="metadata"></video>
           <span class="project-badge">GAME</span>
         </div>
         <div class="project-content">
           <h3>SON OF ITHACA</h3>
-
-          <!-- Insígnia de la nominació -->
           <div class="project-award-card">
-                <img src="img/IndieDevDay.png" alt="IndieDevDay" class="award-logo">   
-                <div class="award-text">
-              <span class="award-badge-title"> Nominee: Best Academic Game</span>
+            <img src="img/IndieDevDay.png" alt="IndieDevDay" class="award-logo">
+            <div class="award-text">
+              <span class="award-badge-title">Nominee: Best Academic Game</span>
               <span class="award-event">IndieDevDay · SAGA Game Fest 2026</span>
             </div>
           </div>
-
           <p class="project-desc">
-          Son of Ithaca is an action-adventure game based on The Odyssey, where you play as Telemachus searching for his lost father, Odysseus. 
-          With the help of Athena, goddess of wisdom, travel to a mysterious island and explore it to obtain new powers from the almighty gods in the form of equippable masks, 
-          then open the portal to the Underworld and face the final challenges. </p>
-
+            Son of Ithaca is an action-adventure game based on The Odyssey, where you play as Telemachus searching for his lost father, Odysseus.
+            With the help of Athena, goddess of wisdom, travel to a mysterious island and explore it to obtain new powers from the almighty gods in the form of equippable masks,
+            then open the portal to the Underworld and face the final challenges.
+          </p>
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('sonOfIthaca')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('sonOfIthaca')">View Project</button>
           </div>
         </div>
       </article>
 
-
-
-      <!-- 3. Odossea Project Card -->
+      <!-- 3. Odossea -->
       <article class="project-card" onclick="openProjectModal('odossea')">
         <div class="project-img-wrapper">
           <img src="img/Odossea/portada updated.png" alt="Odossea" class="project-img">
@@ -295,39 +249,29 @@ On the technical side, I handle asset optimization, scene staging, and mechanics
         </div>
         <div class="project-content">
           <h3>ODOSSEA</h3>
-
-          <!-- Insígnia del premi amb la imatge del CITM -->
           <div class="project-award-card">
             <img src="img/CitmGameJam.png" alt="CITM Game Jam" class="award-logo">
             <img src="img/socialpoint.png" alt="Socialpoint" class="award-logo">
-
             <div class="award-text">
               <span class="award-badge-title">Socialpoint Best Technology Award</span>
               <span class="award-event">9th Gran CITM Game Jam</span>
             </div>
           </div>
-
           <p class="project-desc">
-            A physics-driven cooperative puzzle-platformer centered around character-splitting mechanics. 
-            Players must coordinate actions, leverage unique individual properties, 
+            A physics-driven cooperative puzzle-platformer centered around character-splitting mechanics.
+            Players must coordinate actions, leverage unique individual properties,
             and synchronize movements to navigate complex level hazards and complete their collaborative journey.
           </p>
-
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('odossea')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('odossea')">View Project</button>
           </div>
         </div>
       </article>
-
-    
     </div>
 
-    <!-- Graella de projectes secundaris (amagat inicialment) -->
+    <!-- Projectes Secundaris -->
     <div id="more-projects" class="grid-projectes more-projects-container" style="display: none;">
-
-       <!-- 4. Paraules Màgiques Project Card -->
+      <!-- 4. Paraules Màgiques -->
       <article class="project-card" onclick="openProjectModal('paraulesMagiques')">
         <div class="project-img-wrapper">
           <img src="img/PM/Titol.png" alt="Paraules Màgiques" class="project-img">
@@ -337,19 +281,17 @@ On the technical side, I handle asset optimization, scene staging, and mechanics
         <div class="project-content">
           <h3>PARAULES MÀGIQUES</h3>
           <p class="project-desc">
-            Paraules Màgiques is an educational children's game created by Torrats Games where you help the Bruixa Avorrida find her lost mice. 
-            Drag the correct letters to form words, use the owl's hints if you get stuck, and beat three difficulty levels. 
+            Paraules Màgiques is an educational children's game created by Torrats Games where you help the Bruixa Avorrida find her lost mice.
+            Drag the correct letters to form words, use the owl's hints if you get stuck, and beat three difficulty levels.
             Furthermore, you can unlock a time trial mode to test your mental agility and vocabulary.
           </p>
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('paraulesMagiques')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('paraulesMagiques')">View Project</button>
           </div>
         </div>
       </article>
 
-        <!-- 5. Defend the moon -->
+      <!-- 5. Defend the moon -->
       <article class="project-card" onclick="openProjectModal('defendThemoon')">
         <div class="project-img-wrapper">
           <img src="img/DTM/DefendTheMoon.png" alt="Defend the moon" class="project-img">
@@ -359,34 +301,30 @@ On the technical side, I handle asset optimization, scene staging, and mechanics
         <div class="project-content">
           <h3>DEFEND THE MOON</h3>
           <p class="project-desc">
-            A VR turret defense game developed in Unity for Meta Quest. 
-            Players operate four physical control stations with interactive joysticks to manage turret rotation, 
+            A VR turret defense game developed in Unity for Meta Quest.
+            Players operate four physical control stations with interactive joysticks to manage turret rotation,
             weapon overheat, and enemy waves.
           </p>
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('defendThemoon')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('defendThemoon')">View Project</button>
           </div>
         </div>
       </article>
 
-      <!-- 6. 3D Environment (ArtStation) -->
+      <!-- 6. Medieval Tavern Environment -->
       <article class="project-card" onclick="openProjectModal('medievalTavern')">
         <div class="project-img-wrapper">
           <img src="img/MEDIEVAL.png" alt="3D Environment Art" class="project-img">
           <video class="project-card-video" src="vid/Tavern.mp4" muted loop playsinline preload="metadata"></video>
-          <span class="project-badge">3D ENVIRONMENT </span>
+          <span class="project-badge">3D ENVIRONMENT</span>
         </div>
         <div class="project-content">
-          <h3>MEDIEVAL TAVERN ENVIRONMENT </h3>
+          <h3>MEDIEVAL TAVERN ENVIRONMENT</h3>
           <p class="project-desc">
             A real-time 3D environment focusing on modular architecture, high-to-low poly workflows, PBR materials, and cinematic lighting setup.
           </p>
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('medievalTavern')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('medievalTavern')">View Project</button>
           </div>
         </div>
       </article>
@@ -401,37 +339,35 @@ On the technical side, I handle asset optimization, scene staging, and mechanics
         <div class="project-content">
           <h3>KIM'S UNDERWORLD</h3>
           <p class="project-desc">
-            Kim's Underworld is a 2D Metroidvania platformer with a detailed pixel art aesthetic. 
-            The story follows Kim, a young climber who descends into the underworld to find her lost father. 
-            The game focuses on exploring a cavernous world, using a unique pickaxe climbing mechanic to navigate its challenging levels. 
-            Throughout her journey, Kim will confront creatures and bosses while uncovering an emotional narrative about loss and overcoming the different stages of grief.          </p>
+            Kim's Underworld is a 2D Metroidvania platformer with a detailed pixel art aesthetic.
+            The story follows Kim, a young climber who descends into the underworld to find her lost father.
+            The game focuses on exploring a cavernous world, using a unique pickaxe climbing mechanic to navigate its challenging levels.
+            Throughout her journey, Kim will confront creatures and bosses while uncovering an emotional narrative about loss and overcoming the different stages of grief.
+          </p>
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('kimsUnderworld')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('kimsUnderworld')">View Project</button>
           </div>
         </div>
       </article>
 
-       <!-- 8. God of War Blockout -->
-       <article class="project-card" onclick="openProjectModal('godOfWarBlockout')">
+      <!-- 8. God of War Blockout -->
+      <article class="project-card" onclick="openProjectModal('godOfWarBlockout')">
         <div class="project-img-wrapper">
-         <img src="img/GOW/Captura 1.png" alt="God of War Level Blockout" class="project-img" loading="lazy">
-         <video class="project-card-video" src="vid/GOW.mp4" muted loop playsinline preload="metadata"></video>
-         <span class="project-badge">3D ENVIRONMENT</span>
-       </div>
-  
-      <div class="project-content">
-      <h3>GOD OF WAR  – LEVEL BLOCKOUT</h3>
-      <p class="project-desc">
-        Blockout recreation of the narrative tutorial focused on level design, pacing curves, spatial camera metrics
-        , and gameplay mechanics in Unreal Engine. </p>
-      
-      <div class="project-footer">
-        <button class="btn-view">View Project</button>
-      </div>
-    </div>
-  </article>
+          <img src="img/GOW/Captura 1.png" alt="God of War Level Blockout" class="project-img" loading="lazy">
+          <video class="project-card-video" src="vid/GOW.mp4" muted loop playsinline preload="metadata"></video>
+          <span class="project-badge">3D ENVIRONMENT</span>
+        </div>
+        <div class="project-content">
+          <h3>GOD OF WAR – LEVEL BLOCKOUT</h3>
+          <p class="project-desc">
+            Blockout recreation of the narrative tutorial focused on level design, pacing curves, spatial camera metrics,
+            and gameplay mechanics in Unreal Engine.
+          </p>
+          <div class="project-footer">
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('godOfWarBlockout')">View Project</button>
+          </div>
+        </div>
+      </article>
 
       <!-- 9. Racing Game -->
       <article class="project-card" onclick="openProjectModal('racingGame')">
@@ -443,32 +379,101 @@ On the technical side, I handle asset optimization, scene staging, and mechanics
         <div class="project-content">
           <h3>RACING GAME</h3>
           <p class="project-desc">
-            Racing Game is a uni project made for the Physics subject. The game is a two-player pixel art racing game based on the F1 championship. </p>
+            Racing Game is a uni project made for the Physics subject. The game is a two-player pixel art racing game based on the F1 championship.
+          </p>
           <div class="project-footer">
-            <button class="btn-project btn-view" onclick="event.stopPropagation(); openProjectModal('racingGame')">
-              View Project
-            </button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('racingGame')">View Project</button>
           </div>
         </div>
       </article>
-
-      
-
     </div>
 
-    <!-- Botó per desplegar / plegar -->
     <div class="projects-toggle-wrapper">
       <button id="toggle-projects-btn" class="btn-secondary" onclick="toggleMoreProjects()">
         View All Projects
       </button>
     </div>
-
   </section>
 
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="contact-card">
+      <div class="contact-header">
+        <span class="contact-tag">Get in Touch</span>
+        <h2 class="contact-title">LET'S BUILD SOMETHING GREAT TOGETHER</h2>
+        <p class="contact-desc">
+          I am currently looking for new opportunities, internships, or studio collaborations.
+          Feel free to send me a message directly or connect through my social profiles.
+        </p>
+      </div>
 
-  <!-- =========================================
-       MODAL DE DETALLES DEL PROYECTO
-       ========================================= -->
+      <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+        <input type="hidden" name="access_key" value="2a3525ef-b498-4f54-9f09-b8e300bda48b">
+        <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio">
+
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="custom_subject" placeholder="Subject" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-contact-submit">
+          <span>Send Message</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+
+      <div class="contact-socials">
+        <a href="https://www.linkedin.com/in/mart%C3%AD-mira-58166929a/?isSelfProfile=true" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <a href="https://www.artstation.com/algars15" target="_blank" rel="noopener noreferrer" class="social-link" title="ArtStation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M0 17.723l2.027 3.505h.001a2.424 2.424 0 0 0 2.164 1.332h13.684l-2.585-4.477H0v-.36zm15.66-2.908l-4.707-8.152L6.246 14.815h9.414zm7.986 4.312L16.294 3.018A2.43 2.43 0 0 0 14.184 1.7h-.077a2.428 2.428 0 0 0-2.106 1.258L9.957 6.45l7.653 13.256h4.526a1.21 1.21 0 0 0 1.054-.627 1.22 1.22 0 0 0 .456-1.079z"/>
+          </svg>
+          <span>ArtStation</span>
+        </a>
+
+        <a href="https://mmiraa15.itch.io" target="_blank" rel="noopener noreferrer" class="social-link" title="Itch.io">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3.193 2c-.655 0-1.193.538-1.193 1.193v2.859c0 .655.538 1.193 1.193 1.193h.084c.655 0 1.193-.538 1.193-1.193V3.193C4.47 2.538 3.932 2 3.277 2zm17.614 0c-.655 0-1.193.538-1.193 1.193v2.859c0 .655.538 1.193 1.193 1.193h.084c.655 0 1.193-.538 1.193-1.193V3.193c0-.655-.538-1.193-1.193-1.193zM5.568 5.625c-.714 0-1.293.58-1.293 1.294v4.453c0 .714.579 1.294 1.293 1.294h1.791c.714 0 1.293-.58 1.293-1.294V6.919c0-.714-.579-1.294-1.293-1.294zm12.864 0c-.714 0-1.293.58-1.293 1.294v4.453c0 .714.579 1.294 1.293 1.294h1.791c.714 0 1.293-.58 1.293-1.294V6.919c0-.714-.579-1.294-1.293-1.294zm-9.336 2.375c-.714 0-1.293.58-1.293 1.294v2.078c0 .714.579 1.294 1.293 1.294h3.408c.714 0 1.293-.58 1.293-1.294V9.294c0-.714-.579-1.294-1.293-1.294zM2 13.917v5.333C2 20.767 3.233 22 4.75 22h14.5c1.517 0 2.75-1.233 2.75-2.75v-5.333H2zm6.2 2.75h1.6v1.6H8.2zm4.8 0h1.6v1.6H13z"/>
+          </svg>
+          <span>Itch.io</span>
+        </a>
+
+        <a href="https://github.com/algars15" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Details Modal -->
   <div id="project-modal" class="modal-overlay" onclick="closeProjectModal(event)">
     <div class="modal-container" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeProjectModal()">&times;</button>
@@ -477,93 +482,5 @@ On the technical side, I handle asset optimization, scene staging, and mechanics
   </div>
 
   <script src="script.js"></script>
-
-  <!-- Scroll Progress Bar (Bottom) -->
-<div id="scroll-progress"></div>
-
 </body>
 </html>
- <!-- Secció de Contacte -->
-<section id="contact" class="section contact-section">
-  <div class="contact-card">
-    
-    <div class="contact-header">
-      <span class="contact-tag">Get in Touch</span>
-      <h2 class="contact-title">LET'S BUILD SOMETHING GREAT TOGETHER</h2>
-      <p class="contact-desc">
-        I am currently looking for new opportunities, internships, or studio collaborations. 
-        Feel free to send me a message directly or connect through my social profiles.
-      </p>
-    </div>
-
-  <!-- Contact Form (Direct Email with Web3Forms) -->
-<form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-  <input type="hidden" name="access_key" value="2a3525ef-b498-4f54-9f09-b8e300bda48b" />
-  
-  <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio" />
-
-  <div class="form-group-row">
-    <div class="form-group">
-      <label for="name">Your Name</label>
-      <input type="text" id="name" name="name" placeholder="Your name" required />
-    </div>
-    <div class="form-group">
-      <label for="email">Your Email</label>
-      <input type="email" id="email" name="email" placeholder="name@example.com" required />
-    </div>
-  </div>
-
-  <div class="form-group">
-    <label for="subject">Subject</label>
-    <input type="text" id="subject" name="custom_subject" placeholder="Subject" required />
-  </div>
-
-  <div class="form-group">
-    <label for="message">Message</label>
-    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
-  </div>
-
-  <button type="submit" class="btn-contact-submit">
-    <span>Send Message</span>
-    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="22" y1="2" x2="11" y2="13"></line>
-      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-    </svg>
-  </button>
-</form>
-    <div class="contact-socials">
-      <!-- LinkedIn -->
-      <a href="https://www.linkedin.com/in/mart%C3%AD-mira-58166929a/?isSelfProfile=true" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z"/>
-        </svg>
-        <span>LinkedIn</span>
-      </a>
-
-      <!-- ArtStation -->
-      <a href="https://www.artstation.com/algars15" target="_blank" rel="noopener noreferrer" class="social-link" title="ArtStation">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M0 17.723l2.027 3.505h.001a2.424 2.424 0 0 0 2.164 1.332h13.684l-2.585-4.477H0v-.36zm15.66-2.908l-4.707-8.152L6.246 14.815h9.414zm7.986 4.312L16.294 3.018A2.43 2.43 0 0 0 14.184 1.7h-.077a2.428 2.428 0 0 0-2.106 1.258L9.957 6.45l7.653 13.256h4.526a1.21 1.21 0 0 0 1.054-.627 1.22 1.22 0 0 0 .456-1.079z"/>
-        </svg>
-        <span>ArtStation</span>
-      </a>
-
-      <!-- Itch.io -->
-      <a href="https://mmiraa15.itch.io" target="_blank" rel="noopener noreferrer" class="social-link" title="Itch.io">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M3.193 2c-.655 0-1.193.538-1.193 1.193v2.859c0 .655.538 1.193 1.193 1.193h.084c.655 0 1.193-.538 1.193-1.193V3.193C4.47 2.538 3.932 2 3.277 2zm17.614 0c-.655 0-1.193.538-1.193 1.193v2.859c0 .655.538 1.193 1.193 1.193h.084c.655 0 1.193-.538 1.193-1.193V3.193c0-.655-.538-1.193-1.193-1.193zM5.568 5.625c-.714 0-1.293.58-1.293 1.294v4.453c0 .714.579 1.294 1.293 1.294h1.791c.714 0 1.293-.58 1.293-1.294V6.919c0-.714-.579-1.294-1.293-1.294zm12.864 0c-.714 0-1.293.58-1.293 1.294v4.453c0 .714.579 1.294 1.293 1.294h1.791c.714 0 1.293-.58 1.293-1.294V6.919c0-.714-.579-1.294-1.293-1.294zm-9.336 2.375c-.714 0-1.293.58-1.293 1.294v2.078c0 .714.579 1.294 1.293 1.294h3.408c.714 0 1.293-.58 1.293-1.294V9.294c0-.714-.579-1.294-1.293-1.294zM2 13.917v5.333C2 20.767 3.233 22 4.75 22h14.5c1.517 0 2.75-1.233 2.75-2.75v-5.333H2zm6.2 2.75h1.6v1.6H8.2zm4.8 0h1.6v1.6H13z"/>
-        </svg>
-        <span>Itch.io</span>
-      </a>
-
-      <!-- GitHub -->
-      <a href="https://github.com/algars15" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
-        </svg>
-        <span>GitHub</span>
-      </a>
-    </div>
-
-  </div>
-</section>

@@ -2,8 +2,8 @@ const projectsDetails = {
   ESTIK: {
     title: "ESTIK",
     role: "Level Designer, UI Artist & 3D Artist",
-    modalBgImg:"img/ESTIK/bkg.png",
-     award: {
+    modalBgImg: "img/ESTIK/bkg.png",
+    award: {
       title: "Nominee: Larian Studios for maximum creativity",
       event: "Premis Ludi 2026",
       logos: ["img/ludi.png", "img/larian.png"]
@@ -20,24 +20,24 @@ const projectsDetails = {
     ],
     team: [
       { name: "Martí Mira", role: "Level Designer, UI Artist & 3D Artist", github: "https://github.com/algars15" },
-      { name: "Marc Blánquez", role: "Programmer, 3D Artist & Level Designer", github:"https://github.com/MarcBlanquezPadilla" },
-      { name: "Oscar Alonso", role: "Programmer, Sound Programmer & Level Designer", github:"https://github.com/oscaralonsoo" },
-      { name: "Toni Llovera", role: "Programmer, UI Programmer & Technical Artist", github:"https://github.com/ToniLlovera" }
+      { name: "Marc Blánquez", role: "Programmer, 3D Artist & Level Designer", github: "https://github.com/MarcBlanquezPadilla" },
+      { name: "Oscar Alonso", role: "Programmer, Sound Programmer & Level Designer", github: "https://github.com/oscaralonsoo" },
+      { name: "Toni Llovera", role: "Programmer, UI Programmer & Technical Artist", github: "https://github.com/ToniLlovera" }
     ],
     itchioLink: "https://oalonsoo.itch.io/estik",
     uiCaseStudy: [
-      { title: "Main Menu Screen",  img: "img/ESTIK/embed.png" },
-      { title: "Meadow level", img:"img/ESTIK/cap1.png" },
-      { title: "Snow level",  img: "img/ESTIK/cap2.png" },
-      { title: "Forest level",  img: "img/ESTIK/cap3.png" },
-      { title: "Desert level",  img: "img/ESTIK/cap4.png" },
-      { title: "Lava level",  img: "img/ESTIK/cap5.png" },
-      { title: "UX/UI",  img: "img/ESTIK/cap6.png" },
-      { title: "Level Menu",  img: "img/ESTIK/cap7.png" },
+      { title: "Main Menu Screen", img: "img/ESTIK/embed.png" },
+      { title: "Meadow level", img: "img/ESTIK/cap1.png" },
+      { title: "Snow level", img: "img/ESTIK/cap2.png" },
+      { title: "Forest level", img: "img/ESTIK/cap3.png" },
+      { title: "Desert level", img: "img/ESTIK/cap4.png" },
+      { title: "Lava level", img: "img/ESTIK/cap5.png" },
+      { title: "UX/UI", img: "img/ESTIK/cap6.png" },
+      { title: "Level Menu", img: "img/ESTIK/cap7.png" }
     ]
   },
 
-   sonOfIthaca: {
+  sonOfIthaca: {
     title: "SON OF ITHACA",
     role: "3D Artist & Level Designer",
     modalBgImg: "img/SonOfithaca/cap11.png",
@@ -70,14 +70,14 @@ const projectsDetails = {
       { title: "Pression plate", img: "img/SonOfithaca/cap5.png" },
       { title: "Statue Concepts", img: "img/SonOfithaca/cap8.png" }
     ],
-    team: [{ name: "Nobody Games Studio", role: "Development & Production", github:"https://github.com/NobodyGamesStudio" }],
+    team: [{ name: "Nobody Games Studio", role: "Development & Production", github: "https://github.com/NobodyGamesStudio" }],
     itchioLink: "https://nobody-games-studio.itch.io/son-of-ithaca"
   },
 
   odossea: {
     title: "ODOSSEA",
     role: "Level Designer & Game Designer",
-    modalBgImg:"img/Odossea/bkg.png",
+    modalBgImg: "img/Odossea/bkg.png",
     award: {
       title: "Socialpoint Best Technology Award",
       event: "9th Gran CITM Game Jam",
@@ -94,29 +94,28 @@ const projectsDetails = {
     ],
     team: [
       { name: "Martí Mira", role: "Level Designer & UI/UX Designer", github: "https://github.com/algars15" },
-      { name: "Marc Blánquez", role: "Programmer", github:"https://github.com/MarcBlanquezPadilla" },
-      { name: "Arnau Balasch", role: "2D Artist", github:"https://github.com/Balar05" },
-      { name: "Oscar Alonso", role: "Programmer & Level Designer", github:"https://github.com/oscaralonsoo" },
-      { name: "Toni Llovera", role: "UI/UX Programmer & Programmer", github:"https://github.com/ToniLlovera" }
+      { name: "Marc Blánquez", role: "Programmer", github: "https://github.com/MarcBlanquezPadilla" },
+      { name: "Arnau Balasch", role: "2D Artist", github: "https://github.com/Balar05" },
+      { name: "Oscar Alonso", role: "Programmer & Level Designer", github: "https://github.com/oscaralonsoo" },
+      { name: "Toni Llovera", role: "UI/UX Programmer & Programmer", github: "https://github.com/ToniLlovera" }
     ],
     itchioLink: "https://torratsgames.itch.io/odossea",
     uiCaseStudy: [
       { title: "Game Capture", img: "img/Odossea/cap1.png" },
       { title: "Game Capture", img: "img/Odossea/cap2.png" },
-      { title: "UI Kit ", img: "img/Odossea/ui-kit.png" },
+      { title: "UI Kit", img: "img/Odossea/ui-kit.png" },
       { title: "Menu Hierarchy & Settings Layouts", img: "img/Odossea/ui-panels.png" },
       { title: "Game Menu", img: "img/Odossea/gameMenu.png" },
       { title: "In-Game Pause Overlay", img: "img/Odossea/ui-paused-ingame.png" },
       { title: "In-Game Options Overlay", img: "img/Odossea/ui-options-ingame.png" }
     ]
   },
-  
+
   paraulesMagiques: {
     title: "PARAULES MÀGIQUES",
     role: "UI/UX Designer",
-    modalBgImg:"img/PM/bkg.png",
+    modalBgImg: "img/PM/bkg.png",
     videoSrc: "vid/ParaulesMagiques.mp4",
-    coverImg: "img/PM/Titol.png",
     teamSize: "3",
     devTime: "1 month",
     techStack: "Unity (C#)",
@@ -127,52 +126,50 @@ const projectsDetails = {
     ],
     team: [
       { name: "Martí Mira", role: "UI/UX Designer", github: "https://github.com/algars15" },
-      { name: "Marc Blánquez", role: "Programmer", github:"https://github.com/MarcBlanquezPadilla" },
-      { name: "Arnau Balasch", role: "2D Artist", github:"https://github.com/Balar05" }
+      { name: "Marc Blánquez", role: "Programmer", github: "https://github.com/MarcBlanquezPadilla" },
+      { name: "Arnau Balasch", role: "2D Artist", github: "https://github.com/Balar05" }
     ],
     itchioLink: "https://mmiraa15.itch.io/paraules-magiques",
     uiCaseStudy: [
-      { title: "High-Fidelity Interface",  img: "img/PM/hifi.png" },
+      { title: "High-Fidelity Interface", img: "img/PM/hifi.png" },
       { title: "UX Flow & Low-Fidelity Wireframes", img: "img/PM/wireframes.png" },
-      { title: "Mid-Fidelity Layouts ", img: "img/PM/midfi.png" },
-      { title: "Color Palette ", img: "img/PM/palette.png" },
+      { title: "Mid-Fidelity Layouts", img: "img/PM/midfi.png" },
+      { title: "Color Palette", img: "img/PM/palette.png" },
       { title: "UI", desc: "User Interface Icons", img: "img/PM/UI.png" }
     ]
   },
 
-    defendThemoon: {
+  defendThemoon: {
     title: "DEFEND THE MOON",
     role: "VR Developer",
-    modalBgImg:"img/DTM/bkg.png",
+    modalBgImg: "img/DTM/bkg.png",
     videoSrc: "vid/Defend_the_moon.mp4",
-    coverImg: "img/DTM/cap1.png",
     teamSize: "4",
     devTime: "1 week",
     techStack: "Unity · Meta XR SDK · C# · Maya",
     contributions: [
       "Implemented physical VR interactions using Meta XR Building Blocks, including tactile joysticks, physical start buttons, and both Poke and Ray interactions.",
-    "Designed and built a multi-station cockpit featuring four control stations with diegetic world-space UI screens and live camera render textures."
+      "Designed and built a multi-station cockpit featuring four control stations with diegetic world-space UI screens and live camera render textures."
     ],
     team: [
       { name: "Martí Mira", role: "VR Developer", github: "https://github.com/algars15" },
-      { name: "Marc Blánquez", role: "VR Developer", github:"https://github.com/MarcBlanquezPadilla" },
-      { name: "Arnau Balasch", role: "VR Developer", github:"https://github.com/Balar05" },
-      { name: "Pau Gutsens", role: "VR Developer", github:"https://github.com/Pau-Gutsens" }
+      { name: "Marc Blánquez", role: "VR Developer", github: "https://github.com/MarcBlanquezPadilla" },
+      { name: "Arnau Balasch", role: "VR Developer", github: "https://github.com/Balar05" },
+      { name: "Pau Gutsens", role: "VR Developer", github: "https://github.com/Pau-Gutsens" }
     ],
-    
     pdfLink: "doc/DefendTheMoon_Documentation.pdf",
     buildLink: "https://github.com/MarcBlanquezPadilla/Activity-2---Meta-XR-Building-Blocks/releases/tag/v.1.0",
-     uiCaseStudy: [
-      { title: "Gameplay capture", img:"img/DTM/cap2.png" },
-      { title: "Gameplay capture",  img: "img/DTM/cap1.png" },
-      { title: "Gameplay capture",  img: "img/DTM/cap3.png" }
+    uiCaseStudy: [
+      { title: "Gameplay capture", img: "img/DTM/cap2.png" },
+      { title: "Gameplay capture", img: "img/DTM/cap1.png" },
+      { title: "Gameplay capture", img: "img/DTM/cap3.png" }
     ]
   },
 
   medievalTavern: {
     title: "MEDIEVAL TAVERN ENVIRONMENT",
     role: "Project Lead & Environment Artist",
-    modalBgImg:"img/tavern/cap3.png",
+    modalBgImg: "img/tavern/cap3.png",
     videoSrc: "vid/Tavern.mp4",
     teamSize: "4",
     devTime: "3 weeks",
@@ -195,16 +192,17 @@ const projectsDetails = {
     ],
     team: [
       { name: "Martí Mira", role: "Lead 3D Artist", github: "https://github.com/algars15" },
-      { name: "Marc Blánquez", role: "3D Artist & Programmer", github:"https://github.com/MarcBlanquezPadilla" },
-      { name: "Arnau Balasch", role: "3D Artist", github:"https://github.com/Balar05" },
+      { name: "Marc Blánquez", role: "3D Artist & Programmer", github: "https://github.com/MarcBlanquezPadilla" },
+      { name: "Arnau Balasch", role: "3D Artist", github: "https://github.com/Balar05" },
       { name: "Manel Montes", role: "3D Artist", github: "https://github.com/ManiManetess" }
     ],
     artstationLink: "https://www.artstation.com/artwork/1NGo48"
   },
+
   kimsUnderworld: {
     title: "KIM'S UNDERWORLD",
     role: "Level Designer",
-    modalBgImg:"img/kims.png",
+    modalBgImg: "img/kims.png",
     videoSrc: "vid/KimsUnderworld.mp4",
     teamSize: "19",
     devTime: "4 months",
@@ -224,12 +222,12 @@ const projectsDetails = {
     team: [{ name: "EVER REST GAMES", role: "Production, Art & Programming" }],
     itchioLink: "https://mmiraa15.itch.io/kims-underworld"
   },
+
   godOfWarBlockout: {
     title: "GOD OF WAR – LEVEL BLOCKOUT",
     role: "Level Designer & Blueprint Scripter",
-    modalBgImg:"img/GOW/bkg.png",
+    modalBgImg: "img/GOW/bkg.png",
     videoSrc: "vid/GOW.mp4",
-    coverImg: "img/gow-cover.png",
     teamSize: "2",
     devTime: "1 month",
     techStack: "Unreal Engine, Blueprints",
@@ -252,18 +250,18 @@ const projectsDetails = {
     ],
     team: [
       { name: "Martí Mira", role: "Level Designer & Blueprint Scripter", github: "https://github.com/algars15" },
-      { name: "Marc Blánquez", role: "Level Designer & Blueprint Scripter", github:"https://github.com/MarcBlanquezPadilla" }
+      { name: "Marc Blánquez", role: "Level Designer & Blueprint Scripter", github: "https://github.com/MarcBlanquezPadilla" }
     ],
     pdfLabel: "View LDD (PDF)",
     pdfLink: "doc/Level Design Document_MartiMira .pdf",
     buildLink: "https://drive.google.com/file/d/1JwXPFnCHvom1adk0abyI54cSpUwzAbNp/view?usp=sharing"
   },
+
   racingGame: {
     title: "RACING GAME",
     role: "UI/UX Designer & Programmer",
-    modalBgImg:"img/racinggame/bkg.png",
+    modalBgImg: "img/racinggame/bkg.png",
     videoSrc: "vid/Racing-Game.mp4",
-    coverImg: "img/racing.png",
     teamSize: "5",
     devTime: "3 months",
     techStack: "C++ (Raylib, Box2D)",
@@ -274,43 +272,40 @@ const projectsDetails = {
     ],
     team: [
       { name: "Martí Mira", role: "UI/UX Designer & Programmer", github: "https://github.com/algars15" },
-      { name: "Arnau Balasch", role: "UI/UX Designer & Programmer", github:"https://github.com/Balar05" },
-      { name: "Marc Blánquez", role: "UI/UX Designer & Programmer", github:"https://github.com/MarcBlanquezPadilla" },
+      { name: "Arnau Balasch", role: "UI/UX Designer & Programmer", github: "https://github.com/Balar05" },
+      { name: "Marc Blánquez", role: "UI/UX Designer & Programmer", github: "https://github.com/MarcBlanquezPadilla" },
       { name: "Manel Montes", role: "UI/UX Designer & Programmer", github: "https://github.com/ManiManetess" },
-      { name: "Saüc Pellejero", role: "UI/UX Designer & Programmer", github:"https://github.com/ZReiNa" }
+      { name: "Saüc Pellejero", role: "UI/UX Designer & Programmer", github: "https://github.com/ZReiNa" }
     ],
     uiCaseStudy: [
-      {title:"Car selector",img: "img/racinggame/HNeaHa.png" },
-      {title:"Track selector",img: "img/racinggame/w7LOAg.png" },
-      {title:"Track",img: "img/racinggame/d8iQIE.png" }
-   
+      { title: "Car selector", img: "img/racinggame/HNeaHa.png" },
+      { title: "Track selector", img: "img/racinggame/w7LOAg.png" },
+      { title: "Track", img: "img/racinggame/d8iQIE.png" }
     ],
     itchioLink: "https://mmiraa15.itch.io/racing-game"
   }
 };
 
+let currentUiSlide = 0;
+
 function openProjectModal(projectId) {
+  const project = projectsDetails[projectId];
+  if (!project) return;
+
   currentUiSlide = 0;
   const modalOverlay = document.getElementById("project-modal");
   modalOverlay.style.display = "flex";
   document.body.style.overflow = "hidden";
-  
+
   const modalContainer = modalOverlay.querySelector(".modal-container");
   if (modalContainer) modalContainer.scrollTop = 0;
 
   const projectKeys = Object.keys(projectsDetails);
   const currentIndex = projectKeys.indexOf(projectId);
-  const project = projectsDetails[projectId];
-  if (!project) return;
+  const prevKey = projectKeys[(currentIndex - 1 + projectKeys.length) % projectKeys.length];
+  const nextKey = projectKeys[(currentIndex + 1) % projectKeys.length];
 
-  const prevIndex = (currentIndex - 1 + projectKeys.length) % projectKeys.length;
-  const nextIndex = (currentIndex + 1) % projectKeys.length;
-  const prevKey = projectKeys[prevIndex];
-  const nextKey = projectKeys[nextIndex];
-  const prevProject = projectsDetails[prevKey];
-  const nextProject = projectsDetails[nextKey];
-
- if (project.modalBgImg) {
+  if (project.modalBgImg) {
     modalOverlay.style.backgroundImage = `linear-gradient(rgba(10, 12, 18, 0.22), rgba(10, 12, 18, 0.35)), url('${project.modalBgImg}')`;
     modalOverlay.classList.add("has-custom-bg");
   } else {
@@ -320,77 +315,58 @@ function openProjectModal(projectId) {
 
   let awardHtml = "";
   if (project.award) {
-    if (typeof project.award === "object") {
-      const logosHtml = (project.award.logos || [])
-        .map(logo => `<img src="${logo}" alt="Award Logo" class="award-logo">`)
-        .join("");
+    const logosHtml = (project.award.logos || [])
+      .map(logo => `<img src="${logo}" alt="Award Logo" class="award-logo">`)
+      .join("");
 
-      awardHtml = `
-        <div class="project-award-card modal-award-card">
-          ${logosHtml}
-          <div class="award-text">
-            <span class="award-badge-title">${project.award.title}</span>
-            <span class="award-event">${project.award.event}</span>
-          </div>
-        </div>`;
-    } else {
-      awardHtml = `<div class="project-award-badge">${project.award}</div>`;
-    }
-  }
-
-  let mediaHtml = "";
-  if (project.videoSrc) {
-    mediaHtml = `
-      <div class="modal-video-container">
-        <video controls playsinline preload="metadata" class="modal-video-player" style="width: 100%; border-radius: 8px; display: block;">
-          <source src="${project.videoSrc}" type="video/mp4">
-        </video>
-      </div>`;
-  } else if (project.trailerEmbedUrl) {
-    mediaHtml = `
-      <div class="modal-video-container">
-        <iframe src="${project.trailerEmbedUrl}?autoplay=0" title="${project.title} Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>`;
-  } else if (project.coverImg) {
-    mediaHtml = `<img src="${project.coverImg}" alt="${project.title}" class="modal-header-img">`;
-  }
-
-  let metaBarHtml = "";
-  if (project.teamSize || project.devTime || project.techStack) {
-    metaBarHtml = `
-      <div class="project-meta-bar">
-        ${project.teamSize ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg><span>${project.teamSize}</span></div>` : ""}
-        ${project.devTime ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>${project.devTime}</span></div>` : ""}
-        ${project.techStack ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg><span>${project.techStack}</span></div>` : ""}
+    awardHtml = `
+      <div class="project-award-card modal-award-card">
+        ${logosHtml}
+        <div class="award-text">
+          <span class="award-badge-title">${project.award.title}</span>
+          <span class="award-event">${project.award.event}</span>
+        </div>
       </div>`;
   }
+
+  const mediaHtml = project.videoSrc
+    ? `<div class="modal-video-container">
+         <video controls playsinline preload="metadata" class="modal-video-player">
+           <source src="${project.videoSrc}" type="video/mp4">
+         </video>
+       </div>`
+    : "";
+
+  const metaBarHtml = (project.teamSize || project.devTime || project.techStack)
+    ? `<div class="project-meta-bar">
+         ${project.teamSize ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg><span>${project.teamSize}</span></div>` : ""}
+         ${project.devTime ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>${project.devTime}</span></div>` : ""}
+         ${project.techStack ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg><span>${project.techStack}</span></div>` : ""}
+       </div>`
+    : "";
 
   let teamHtml = "";
   if (project.team && project.team.length > 0) {
     teamHtml = `
       <h3 class="modal-section-title">TEAM & CREDITS</h3>
       <div class="modal-team-grid">
-        ${project.team.map(member => {
-          if (member.github) {
-            return `
-              <a href="${member.github}" target="_blank" rel="noopener noreferrer" class="team-member team-member-link" title="Veure GitHub de ${member.name}">
-                <div class="member-info">
-                  <span class="member-name">${member.name}</span>
-                  <span class="member-role">${member.role}</span>
-                </div>
-                <div class="member-gh-badge">
-                  <svg class="member-gh-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
-                  </svg>
-                </div>
-              </a>`;
-          }
-          return `
-            <div class="team-member">
-              <span class="member-name">${member.name}</span>
-              <span class="member-role">${member.role}</span>
-            </div>`;
-        }).join("")}
+        ${project.team.map(member => member.github
+          ? `<a href="${member.github}" target="_blank" rel="noopener noreferrer" class="team-member team-member-link" title="GitHub: ${member.name}">
+               <div class="member-info">
+                 <span class="member-name">${member.name}</span>
+                 <span class="member-role">${member.role}</span>
+               </div>
+               <div class="member-gh-badge">
+                 <svg class="member-gh-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                   <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                 </svg>
+               </div>
+             </a>`
+          : `<div class="team-member">
+               <span class="member-name">${member.name}</span>
+               <span class="member-role">${member.role}</span>
+             </div>`
+        ).join("")}
       </div>`;
   }
 
@@ -413,8 +389,7 @@ function openProjectModal(projectId) {
         <span>View on ArtStation</span>
       </a>`;
   }
- if (project.pdfLink) {
-    const docText = project.pdfLabel || "View Documentation";
+  if (project.pdfLink) {
     actionButtonsHtml += `
       <a href="${project.pdfLink}" target="_blank" rel="noopener noreferrer" class="btn-project btn-view">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -424,7 +399,7 @@ function openProjectModal(projectId) {
           <line x1="16" y1="17" x2="8" y2="17"/>
           <polyline points="10 9 9 9 8 9"/>
         </svg>
-        <span>${docText}</span>
+        <span>${project.pdfLabel || "View Documentation"}</span>
       </a>`;
   }
   if (project.buildLink) {
@@ -441,12 +416,7 @@ function openProjectModal(projectId) {
   if (project.uiCaseStudy && project.uiCaseStudy.length > 0) {
     const firstSlide = project.uiCaseStudy[0];
     const thumbsHtml = project.uiCaseStudy.map((slide, idx) => `
-      <img 
-        src="${slide.img}" 
-        alt="Thumb ${idx + 1}" 
-        class="ui-thumb ${idx === 0 ? 'active' : ''}" 
-        onclick="goToUiSlide(${idx}, '${projectId}')"
-      />
+      <img src="${slide.img}" alt="Thumb ${idx + 1}" class="ui-thumb ${idx === 0 ? 'active' : ''}" onclick="goToUiSlide(${idx}, '${projectId}')">
     `).join("");
 
     uiCaseStudyHtml = `
@@ -469,32 +439,30 @@ function openProjectModal(projectId) {
               </div>
             </div>
           </div>
-          ${firstSlide.desc ? `<p id="ui-slide-desc">${firstSlide.desc}</p>` : `<p id="ui-slide-desc" style="display: none;"></p>`}
+          <p id="ui-slide-desc" style="display: ${firstSlide.desc ? 'block' : 'none'};">${firstSlide.desc || ""}</p>
         </div>
       </div>`;
   }
 
-  // Navegació inferior entre projectes
   const projectNavHtml = `
     <div class="modal-project-nav">
       <button type="button" class="btn-modal-nav prev" onclick="openProjectModal('${prevKey}')">
         <span class="nav-arrow">&#10094;</span>
         <div class="nav-text">
           <span class="nav-label">Previous Project</span>
-          <span class="nav-title">${prevProject.title}</span>
+          <span class="nav-title">${projectsDetails[prevKey].title}</span>
         </div>
       </button>
       <button type="button" class="btn-modal-nav next" onclick="openProjectModal('${nextKey}')">
         <div class="nav-text">
           <span class="nav-label">Next Project</span>
-          <span class="nav-title">${nextProject.title}</span>
+          <span class="nav-title">${projectsDetails[nextKey].title}</span>
         </div>
         <span class="nav-arrow">&#10095;</span>
       </button>
     </div>`;
 
-  const modalBody = document.getElementById("modal-body");
-  modalBody.innerHTML = `
+  document.getElementById("modal-body").innerHTML = `
     <h2 class="modal-title">${project.title}</h2>
     <div class="modal-role-badge">
       <span class="role-label">Role</span>
@@ -516,8 +484,7 @@ function openProjectModal(projectId) {
 }
 
 function closeProjectModal(event) {
-  // Només es tanca si es crida directament (ex. tecla Escape) o des del botó X
-  if (!event || event.target.closest(".modal-close")) {
+  if (!event || event.target.closest(".modal-close") || event.target.id === "project-modal") {
     const modalOverlay = document.getElementById("project-modal");
     modalOverlay.style.display = "none";
     modalOverlay.style.backgroundImage = "none";
@@ -527,25 +494,15 @@ function closeProjectModal(event) {
   }
 }
 
-// Variable global per al control de les diapositives del modal Showcase
-let currentUiSlide = 0;
-
 function toggleMoreProjects() {
   const moreProjects = document.getElementById("more-projects");
   const toggleBtn = document.getElementById("toggle-projects-btn");
+  const isHidden = moreProjects.style.display === "none" || moreProjects.style.display === "";
 
-  if (moreProjects.style.display === "none" || moreProjects.style.display === "") {
-    moreProjects.style.display = "grid";
-    toggleBtn.textContent = "Show Less";
-  } else {
-    moreProjects.style.display = "none";
-    toggleBtn.textContent = "View All Projects";
-  }
+  moreProjects.style.display = isHidden ? "grid" : "none";
+  toggleBtn.textContent = isHidden ? "Show Less" : "View All Projects";
 }
 
-// ==========================================================================
-// CONTROL I NAVEGACIÓ DEL SHOWCASE (MODAL)
-// ==========================================================================
 function renderSlideState(newIndex, projectId, direction = 1) {
   const project = projectsDetails[projectId];
   if (!project || !project.uiCaseStudy) return;
@@ -554,13 +511,9 @@ function renderSlideState(newIndex, projectId, direction = 1) {
   const imgElem = document.getElementById("ui-slide-img");
   const titleElem = document.getElementById("ui-slide-title");
   const descElem = document.getElementById("ui-slide-desc");
+  const counterElem = document.getElementById("ui-slide-counter");
 
-  // Si avancem (direction > 0): la foto vella surt cap a l'esquerra i la nova entra des de la dreta
-  // Si reculem (direction < 0): la foto vella surt cap a la dreta i la nova entra des de l'esquerra
-  const exitClass = direction > 0 ? "slide-exit-left" : "slide-exit-right";
-  const enterClass = direction > 0 ? "slide-enter-right" : "slide-enter-left";
-
-  if (imgElem) imgElem.className = exitClass;
+  if (imgElem) imgElem.className = direction > 0 ? "slide-exit-left" : "slide-exit-right";
 
   setTimeout(() => {
     currentUiSlide = newIndex;
@@ -568,31 +521,21 @@ function renderSlideState(newIndex, projectId, direction = 1) {
 
     if (imgElem) {
       imgElem.src = current.img;
-      imgElem.className = enterClass;
+      imgElem.className = direction > 0 ? "slide-enter-right" : "slide-enter-left";
     }
-
     if (titleElem) titleElem.textContent = current.title;
-
-    const counterElem = document.getElementById("ui-slide-counter");
     if (counterElem) counterElem.textContent = `${currentUiSlide + 1} / ${slides.length}`;
 
     if (descElem) {
-      if (current.desc) {
-        descElem.textContent = current.desc;
-        descElem.style.display = "block";
-      } else {
-        descElem.textContent = "";
-        descElem.style.display = "none";
-      }
+      descElem.textContent = current.desc || "";
+      descElem.style.display = current.desc ? "block" : "none";
     }
 
-    // Actualitza la miniatura activa i la centra al viewport
-    const thumbs = document.querySelectorAll(".ui-thumb");
-    thumbs.forEach((thumb, idx) => {
+    document.querySelectorAll(".ui-thumb").forEach((thumb, idx) => {
       const isActive = idx === currentUiSlide;
       thumb.classList.toggle("active", isActive);
       if (isActive) {
-        thumb.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        thumb.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
       }
     });
 
@@ -607,25 +550,24 @@ function renderSlideState(newIndex, projectId, direction = 1) {
 function changeUiSlide(direction, projectId) {
   const project = projectsDetails[projectId];
   if (!project || !project.uiCaseStudy) return;
-  
-  let nextIndex = currentUiSlide + direction;
-  if (nextIndex < 0) nextIndex = project.uiCaseStudy.length - 1;
-  if (nextIndex >= project.uiCaseStudy.length) nextIndex = 0;
-
+  const total = project.uiCaseStudy.length;
+  const nextIndex = (currentUiSlide + direction + total) % total;
   renderSlideState(nextIndex, projectId, direction);
 }
 
 function goToUiSlide(targetIndex, projectId) {
   if (targetIndex === currentUiSlide) return;
-  const direction = targetIndex > currentUiSlide ? 1 : -1;
-  renderSlideState(targetIndex, projectId, direction);
+  renderSlideState(targetIndex, projectId, targetIndex > currentUiSlide ? 1 : -1);
 }
 
-// ==========================================================================
-// ESDEVENIMENT INICIAL DOMCONTENTLOADED
-// ==========================================================================
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    const modal = document.getElementById("project-modal");
+    if (modal && modal.style.display === "flex") closeProjectModal();
+  }
+});
 
+document.addEventListener("DOMContentLoaded", () => {
   // 1. Hover i Reproducció de Vídeos en Targetes
   const projectCards = document.querySelectorAll(".project-card");
   projectCards.forEach(card => {
@@ -636,11 +578,7 @@ document.addEventListener("DOMContentLoaded", () => {
     video.defaultMuted = true;
 
     card.addEventListener("mouseenter", () => {
-      video.muted = true;
-      const playPromise = video.play();
-      if (playPromise !== undefined) {
-        playPromise.catch(error => console.warn("Reproducció cancel·lada:", error));
-      }
+      video.play().catch(() => {});
     });
 
     card.addEventListener("mouseleave", () => {
@@ -649,132 +587,16 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  //2. Lògica per fer apareixer la navigation bar
-const siteHeader = document.querySelector("header");
-  const toggleHeaderVisibility = () => {
-    if (!siteHeader) return;
-    if (window.scrollY > 80) {
-      siteHeader.classList.add("nav-visible");
-    } else {
-      siteHeader.classList.remove("nav-visible");
-    }
-  };
-  toggleHeaderVisibility();
-  window.addEventListener("scroll", toggleHeaderVisibility, { passive: true });
-
-  // 3. Animació de Scroll (Reveal d'elements incloent la secció #about)
-  const elementsToAnimate = document.querySelectorAll(
-    "#about, .project-card, .skill-card, .about-hero-card, .contact-card"
-  );
-
-  elementsToAnimate.forEach((el) => el.classList.add("reveal"));
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("active");
-      } else {
-        entry.target.classList.remove("active");
-      }
-    });
-  }, { threshold: 0.1 });
-
-  elementsToAnimate.forEach((el) => observer.observe(el));
-
-  // 4. Efecte Tilt 3D a les Targetes de Projectes
-  projectCards.forEach((card) => {
-    card.addEventListener("mousemove", (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-
-      const centerX = rect.width / 2;
-      const centerY = rect.height / 2;
-
-      const rotateX = ((y - centerY) / centerY) * -4;
-      const rotateY = ((x - centerX) / centerX) * 4;
-
-      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
-    });
-
-    card.addEventListener("mouseleave", () => {
-      card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
-    });
-  });
-
-  // 5. Cursor Estrella Fugaç (Ocult directament en mòbils / pantalles tàctils)
-  const cursorDot = document.querySelector(".star-cursor-dot");
-  const canvas = document.getElementById("cursor-canvas");
-
-  const isMobile = window.matchMedia("(hover: none) and (pointer: coarse)").matches || window.innerWidth <= 768;
-
-  if (isMobile) {
-    if (cursorDot) cursorDot.remove();
-    if (canvas) canvas.remove();
-  } else if (cursorDot && canvas) {
-    const ctx = canvas.getContext("2d");
-    let points = [];
-
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-    window.addEventListener("resize", resizeCanvas);
-    resizeCanvas();
-
-    window.addEventListener("mousemove", (e) => {
-      const x = e.clientX;
-      const y = e.clientY;
-
-      cursorDot.style.left = `${x}px`;
-      cursorDot.style.top = `${y}px`;
-
-      points.push({ x, y, life: 1.0 });
-    });
-
-    function renderShootingStar() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-      if (points.length > 1) {
-        for (let i = 0; i < points.length - 1; i++) {
-          const pt1 = points[i];
-          const pt2 = points[i + 1];
-
-          ctx.beginPath();
-          ctx.moveTo(pt1.x, pt1.y);
-          ctx.lineTo(pt2.x, pt2.y);
-
-          ctx.lineWidth = (i / points.length) * 4;
-          ctx.strokeStyle = `rgba(237, 174, 73, ${pt1.life})`;
-          ctx.lineCap = "round";
-          ctx.stroke();
-
-          pt1.life -= 0.04;
-        }
-
-        points = points.filter((p) => p.life > 0);
-      }
-
-      requestAnimationFrame(renderShootingStar);
-    }
-
-    renderShootingStar();
-
-    const interactiveElements = document.querySelectorAll(
-      "a, button, .project-card, .btn-secondary, input, textarea, .skill-card"
-    );
-
-    interactiveElements.forEach((el) => {
-      el.addEventListener("mouseenter", () => document.body.classList.add("cursor-hover"));
-      el.addEventListener("mouseleave", () => document.body.classList.remove("cursor-hover"));
-    });
-  }
-
-  // 6. Scrollspy per al Menú de Navegació
+  // 2. Visibilitat del Header i Scrollspy en un sol listener
+  const siteHeader = document.querySelector("header");
   const navLinks = document.querySelectorAll(".nav-links a");
   const allSections = document.querySelectorAll("section[id]");
 
-  window.addEventListener("scroll", () => {
+  const handleScroll = () => {
+    if (siteHeader) {
+      siteHeader.classList.toggle("nav-visible", window.scrollY > 50);
+    }
+
     let currentSectionId = "";
     const scrollPosition = window.scrollY + 200;
 
@@ -785,11 +607,92 @@ const siteHeader = document.querySelector("header");
     });
 
     navLinks.forEach((link) => {
-      link.classList.remove("active");
-      if (link.getAttribute("href") === `#${currentSectionId}`) {
-        link.classList.add("active");
-      }
+      link.classList.toggle("active", link.getAttribute("href") === `#${currentSectionId}`);
+    });
+  };
+
+  handleScroll();
+  window.addEventListener("scroll", handleScroll, { passive: true });
+
+  // 3. Animació de Scroll (Reveal)
+  const elementsToAnimate = document.querySelectorAll(
+    "#about, .project-card, .skill-card, .about-hero-card, .contact-card"
+  );
+  elementsToAnimate.forEach((el) => el.classList.add("reveal"));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      entry.target.classList.toggle("active", entry.isIntersecting);
+    });
+  }, { threshold: 0.1 });
+
+  elementsToAnimate.forEach((el) => observer.observe(el));
+
+  // 4. Efecte Tilt 3D a les Targetes de Projectes
+  projectCards.forEach((card) => {
+    card.addEventListener("mousemove", (e) => {
+      const rect = card.getBoundingClientRect();
+      const rotateX = (((e.clientY - rect.top) - rect.height / 2) / (rect.height / 2)) * -4;
+      const rotateY = (((e.clientX - rect.left) - rect.width / 2) / (rect.width / 2)) * 4;
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+    });
+
+    card.addEventListener("mouseleave", () => {
+      card.style.transform = "perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)";
     });
   });
 
+  // 5. Cursor Estrella Fugaç (només en escriptori)
+  const cursorDot = document.querySelector(".star-cursor-dot");
+  const canvas = document.getElementById("cursor-canvas");
+  const isMobile = window.matchMedia("(hover: none) and (pointer: coarse)").matches || window.innerWidth <= 768;
+
+  if (isMobile) {
+    if (cursorDot) cursorDot.remove();
+    if (canvas) canvas.remove();
+  } else if (cursorDot && canvas) {
+    const ctx = canvas.getContext("2d");
+    let points = [];
+
+    const resizeCanvas = () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    };
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    window.addEventListener("mousemove", (e) => {
+      cursorDot.style.left = `${e.clientX}px`;
+      cursorDot.style.top = `${e.clientY}px`;
+      points.push({ x: e.clientX, y: e.clientY, life: 1.0 });
+    });
+
+    const renderShootingStar = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      if (points.length > 1) {
+        for (let i = 0; i < points.length - 1; i++) {
+          ctx.beginPath();
+          ctx.moveTo(points[i].x, points[i].y);
+          ctx.lineTo(points[i + 1].x, points[i + 1].y);
+          ctx.lineWidth = (i / points.length) * 4;
+          ctx.strokeStyle = `rgba(237, 174, 73, ${points[i].life})`;
+          ctx.lineCap = "round";
+          ctx.stroke();
+          points[i].life -= 0.04;
+        }
+        points = points.filter((p) => p.life > 0);
+      }
+
+      requestAnimationFrame(renderShootingStar);
+    };
+
+    renderShootingStar();
+
+    document.querySelectorAll("a, button, .project-card, .btn-secondary, input, textarea, .skill-card")
+      .forEach((el) => {
+        el.addEventListener("mouseenter", () => document.body.classList.add("cursor-hover"));
+        el.addEventListener("mouseleave", () => document.body.classList.remove("cursor-hover"));
+      });
+  }
 });
