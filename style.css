@@ -1,3 +1,10 @@
+@font-face {
+  font-family: 'Fat Kat';
+  src: url('fonts/Fat\ Kat\ -\ \(Demo\)\ hanscostudio.com.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
@@ -1567,4 +1574,19 @@ body.cursor-hover .star-cursor-dot {
   .modal-project-nav {
     flex-direction: column;
   }
+}
+/* ==========================================================================
+   TIPOGRAFÍA EN TÍTULOS Y ENCABEZADOS
+   ========================================================================== */
+.logo,
+.logo-text,
+.section h2,
+.about-hero-title,
+.project-content h3,
+.modal-title,
+.modal-section-title,
+.contact-title {
+  font-family: 'Fat Kat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-weight: normal;
+  letter-spacing: 0.02em;
 }

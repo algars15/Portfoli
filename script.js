@@ -38,7 +38,7 @@ const projectsDetails = {
   },
 
    sonOfIthaca: {
-    title: "Son of Ithaca",
+    title: "SON OF ITHACA",
     role: "3D Artist & Level Designer",
     modalBgImg: "img/SonOfithaca/cap11.png",
     award: {
@@ -75,7 +75,7 @@ const projectsDetails = {
   },
 
   odossea: {
-    title: "Odossea",
+    title: "ODOSSEA",
     role: "Level Designer & Game Designer",
     modalBgImg:"img/Odossea/bkg.png",
     award: {
@@ -112,7 +112,7 @@ const projectsDetails = {
   },
   
   paraulesMagiques: {
-    title: "Paraules Màgiques",
+    title: "PARAULES MÀGIQUES",
     role: "UI/UX Designer",
     modalBgImg:"img/PM/bkg.png",
     videoSrc: "vid/ParaulesMagiques.mp4",
@@ -141,7 +141,7 @@ const projectsDetails = {
   },
 
     defendThemoon: {
-    title: "Defend the moon",
+    title: "DEFEND THE MOON",
     role: "VR Developer",
     modalBgImg:"img/DTM/bkg.png",
     videoSrc: "vid/Defend_the_moon.mp4",
@@ -170,7 +170,7 @@ const projectsDetails = {
   },
 
   medievalTavern: {
-    title: "Medieval Tavern Environment",
+    title: "MEDIEVAL TAVERN ENVIRONMENT",
     role: "Project Lead & Environment Artist",
     modalBgImg:"img/tavern/cap3.png",
     videoSrc: "vid/Tavern.mp4",
@@ -202,7 +202,7 @@ const projectsDetails = {
     artstationLink: "https://www.artstation.com/artwork/1NGo48"
   },
   kimsUnderworld: {
-    title: "Kim's Underworld",
+    title: "KIM'S UNDERWORLD",
     role: "Level Designer",
     modalBgImg:"img/kims.png",
     videoSrc: "vid/KimsUnderworld.mp4",
@@ -225,7 +225,7 @@ const projectsDetails = {
     itchioLink: "https://mmiraa15.itch.io/kims-underworld"
   },
   godOfWarBlockout: {
-    title: "God of War – Level Blockout",
+    title: "GOD OF WAR – LEVEL BLOCKOUT",
     role: "Level Designer & Blueprint Scripter",
     modalBgImg:"img/GOW/bkg.png",
     videoSrc: "vid/GOW.mp4",
@@ -259,7 +259,7 @@ const projectsDetails = {
     buildLink: "https://drive.google.com/file/d/1JwXPFnCHvom1adk0abyI54cSpUwzAbNp/view?usp=sharing"
   },
   racingGame: {
-    title: "Racing Game",
+    title: "RACING GAME",
     role: "UI/UX Designer & Programmer",
     modalBgImg:"img/racinggame/bkg.png",
     videoSrc: "vid/Racing-Game.mp4",
@@ -368,7 +368,7 @@ function openProjectModal(projectId) {
   let teamHtml = "";
   if (project.team && project.team.length > 0) {
     teamHtml = `
-      <h3 class="modal-section-title">Team & Credits</h3>
+      <h3 class="modal-section-title">TEAM & CREDITS</h3>
       <div class="modal-team-grid">
         ${project.team.map(member => {
           if (member.github) {
@@ -450,7 +450,7 @@ function openProjectModal(projectId) {
     `).join("");
 
     uiCaseStudyHtml = `
-      <h3 class="modal-section-title">Showcase</h3>
+      <h3 class="modal-section-title">SHOWCASE</h3>
       <div class="ui-slider-container">
         <div class="ui-slider-viewport">
           <img id="ui-slide-img" src="${firstSlide.img}" alt="Slide" onclick="window.open(this.src, '_blank')">
@@ -503,7 +503,7 @@ function openProjectModal(projectId) {
     ${awardHtml}
     ${mediaHtml}
     ${metaBarHtml}
-    <h3 class="modal-section-title">My Key Contributions</h3>
+    <h3 class="modal-section-title">MY KEY CONTRIBUTIONS</h3>
     <ul class="modal-list">
       ${project.contributions.map(item => `<li>${item}</li>`).join("")}
     </ul>
