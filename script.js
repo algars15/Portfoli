@@ -649,25 +649,18 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 2. Transició Slides de Fons al Hero
-  const bgSlides = document.querySelectorAll(".hero-bg-slide");
-  if (bgSlides.length > 0) {
-    let currentIndex = 0;
-    setInterval(() => {
-      const previousIndex = currentIndex;
-      currentIndex = (currentIndex + 1) % bgSlides.length;
-
-      bgSlides[previousIndex].classList.remove("active");
-      bgSlides[previousIndex].classList.add("exit-left");
-
-      bgSlides[currentIndex].classList.remove("exit-left");
-      bgSlides[currentIndex].classList.add("active");
-
-      setTimeout(() => {
-        bgSlides[previousIndex].classList.remove("exit-left");
-      }, 1200);
-    }, 5000);
-  }
+  //2. Lògica per fer apareixer la navigation bar
+const siteHeader = document.querySelector("header");
+  const toggleHeaderVisibility = () => {
+    if (!siteHeader) return;
+    if (window.scrollY > 80) {
+      siteHeader.classList.add("nav-visible");
+    } else {
+      siteHeader.classList.remove("nav-visible");
+    }
+  };
+  toggleHeaderVisibility();
+  window.addEventListener("scroll", toggleHeaderVisibility, { passive: true });
 
   // 3. Animació de Scroll (Reveal d'elements incloent la secció #about)
   const elementsToAnimate = document.querySelectorAll(
