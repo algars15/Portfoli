@@ -287,6 +287,7 @@ const projectsDetails = {
 };
 
 let currentUiSlide = 0;
+let activeProjectFilter = "all";
 
 function openProjectModal(projectId) {
   const project = projectsDetails[projectId];
@@ -494,13 +495,40 @@ function closeProjectModal(event) {
   }
 }
 
-function toggleMoreProjects() {
-  const moreProjects = document.getElementById("more-projects");
-  const toggleBtn = document.getElementById("toggle-projects-btn");
-  const isHidden = moreProjects.style.display === "none" || moreProjects.style.display === "";
+function filterProjects(category, clickedBtn) {
+  activeProjectFilter = category;
 
-  moreProjects.style.display = isHidden ? "grid" : "none";
-  toggleBtn.textContent = isHidden ? "Show Less" : "View All Projects";
+  document.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.classList.toggle("active", btn === clickedBtn);
+  });
+
+  const grid = document.getElementById("projects-grid");
+  const toggleWrapper = document.querySelector(".projects-toggle-wrapper");
+  const allCards = grid.querySelectorAll(".project-card");
+
+  if (activeProjectFilter === "all") {
+    grid.classList.remove("is-filtered");
+    allCards.forEach((card) => {
+      card.style.display = "";
+    });
+    if (toggleWrapper) toggleWrapper.style.display = "flex";
+    return;
+  }
+
+  grid.classList.add("is-filtered");
+  if (toggleWrapper) toggleWrapper.style.display = "none";
+
+  allCards.forEach((card) => {
+    card.style.display = card.dataset.category === activeProjectFilter ? "" : "none";
+  });
+}
+
+function toggleMoreProjects() {
+  const grid = document.getElementById("projects-grid");
+  const toggleBtn = document.getElementById("toggle-projects-btn");
+  const isExpanded = grid.classList.toggle("is-expanded");
+
+  toggleBtn.textContent = isExpanded ? "Show Less" : "View All Projects";
 }
 
 function renderSlideState(newIndex, projectId, direction = 1) {

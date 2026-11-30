@@ -55,7 +55,8 @@ body {
 .project-content h3,
 .modal-title,
 .modal-section-title,
-.contact-title {
+.contact-title,
+.filter-btn {
   font-family: 'Fat Kat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-weight: normal;
   letter-spacing: 0.1em;
@@ -379,6 +380,35 @@ header.nav-visible {
 /* ==========================================================================
    8. SECCIÓ DE PROJECTES
    ========================================================================== */
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-btn {
+  background-color: var(--bg-card);
+  color: var(--color-dark);
+  border: 1px solid var(--border-color);
+  padding: 0.55rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--color-dark);
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background-color: var(--color-dark);
+  color: var(--color-secondary);
+  border-color: var(--color-dark);
+}
+
 .grid-projectes {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -386,6 +416,10 @@ header.nav-visible {
   margin-top: 1.5rem;
   width: 100%;
   perspective: 1000px;
+}
+
+#projects-grid:not(.is-expanded):not(.is-filtered) .project-card:nth-child(n+4) {
+  display: none;
 }
 
 .project-card {
@@ -543,10 +577,6 @@ header.nav-visible {
 
 .btn-view:hover {
   background-color: var(--color-muted);
-}
-
-.more-projects-container {
-  margin-top: 2rem;
 }
 
 .projects-toggle-wrapper {
