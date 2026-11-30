@@ -132,12 +132,13 @@ header {
 .hero {
   position: relative;
   text-align: center;
-  padding: 8rem 2rem 7rem;
-  min-height: 75vh;
+  padding: 2rem;
+  height: calc(100vh - 68px);
+  min-height: 540px;
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden; 
+  overflow: hidden;
   border-bottom: 1px solid var(--border-color);
 }
 
