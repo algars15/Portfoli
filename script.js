@@ -3,6 +3,11 @@ const projectsDetails = {
     title: "ESTIK",
     role: "Level Designer, UI Artist & 3D Artist",
     modalBgImg:"img/ESTIK/bkg.png",
+     award: {
+      title: "Nominee: Larian Studios for maximum creativity",
+      event: "Premis Ludi 2026",
+      logos: ["img/ludi.png", "img/larian.png"]
+    },
     videoSrc: "vid/ESTIK.mp4",
     teamSize: "4",
     devTime: "1 month",
