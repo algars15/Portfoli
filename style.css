@@ -49,6 +49,7 @@ body {
 }
 
 .logo,
+.nav-links a,
 .section h2,
 .about-hero-title,
 .project-content h3,
@@ -57,7 +58,7 @@ body {
 .contact-title {
   font-family: 'Fat Kat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-weight: normal;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.1em;
 }
 
 /* ==========================================================================
@@ -128,7 +129,7 @@ header.nav-visible {
 
 .nav-links a {
   text-decoration: none;
-  color: var(--color-muted);
+  color: var(--color-dark);
   font-weight: 600;
   font-size: 0.95rem;
   padding: 0.45rem 0.85rem;
