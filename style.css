@@ -1178,11 +1178,13 @@ header.nav-visible {
   color: var(--bg-card);
 }
 
-.contact-title {
+.contact-card .contact-title {
   font-size: 2rem;
-  color: var(--bg-main);
+  color: #ffffff;
   line-height: 1.15;
-  margin: 0;
+  margin: 0 0 0.8rem 0;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid #ffffff;
 }
 
 .contact-desc {
