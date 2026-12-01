@@ -21,12 +21,20 @@
         <div class="logo">MARTÍ MIRA VÁZQUEZ</div>
       </a>
 
-      <ul class="nav-links">
-        <li><a href="#about">ABOUT ME</a></li>
-        <li><a href="#skills">SKILLS</a></li>
-        <li><a href="#projects">PROJECTS</a></li>
-        <li><a href="#contact">CONTACT</a></li>
-      </ul>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#about" data-i18n="nav_about">ABOUT ME</a></li>
+          <li><a href="#skills" data-i18n="nav_skills">SKILLS</a></li>
+          <li><a href="#projects" data-i18n="nav_projects">PROJECTS</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">CONTACT</a></li>
+        </ul>
+
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+          <button type="button" class="lang-btn" data-lang="ca" onclick="setLanguage('ca')">CAT</button>
+          <button type="button" class="lang-btn" data-lang="es" onclick="setLanguage('es')">ES</button>
+        </div>
+      </div>
     </nav>
   </header>
 
@@ -39,9 +47,9 @@
   <section id="about" class="section about-hero">
     <div class="about-hero-card">
       <div class="about-hero-content">
-        <h1 class="about-hero-title"><strong>HI!</strong> I'M MARTÍ</h1>
+        <h1 class="about-hero-title" data-i18n="about_title"><strong>HI!</strong> I'M MARTÍ</h1>
 
-        <p class="about-hero-desc">
+        <p class="about-hero-desc" data-i18n="about_desc">
           Videogame Design and Development student specializing in <strong>Level Design, 3D Art, and UI/UX Design</strong>.
           On the artistic and design side, my focus is on digital sculpting, high-to-low poly modeling, PBR texturing, and crafting intuitive, visually cohesive UI/UX player experiences.
           On the technical side, I handle asset optimization, scene staging, and mechanics implementation across <strong>Unity and Unreal Engine</strong>.
@@ -49,16 +57,16 @@
 
         <div class="about-meta-grid">
           <div class="about-meta-item">
-            <span class="meta-label">Location:</span>
-            <span class="meta-val">Barcelona, Spain</span>
+            <span class="meta-label" data-i18n="meta_loc_label">Location:</span>
+            <span class="meta-val" data-i18n="meta_loc_val">Barcelona, Spain</span>
           </div>
           <div class="about-meta-item">
-            <span class="meta-label">Status:</span>
-            <span class="meta-val">Available for Internship</span>
+            <span class="meta-label" data-i18n="meta_status_label">Status:</span>
+            <span class="meta-val" data-i18n="meta_status_val">Available for Internship</span>
           </div>
           <div class="about-meta-item">
-            <span class="meta-label">Languages:</span>
-            <span class="meta-val">Catalan, Spanish, English</span>
+            <span class="meta-label" data-i18n="meta_lang_label">Languages:</span>
+            <span class="meta-val" data-i18n="meta_lang_val">Catalan, Spanish, English</span>
           </div>
         </div>
 
@@ -77,7 +85,7 @@
               <polyline points="7 10 12 15 17 10"></polyline>
               <line x1="12" y1="15" x2="12" y2="3"></line>
             </svg>
-            <span>Download CV</span>
+            <span data-i18n="btn_cv">Download CV</span>
           </a>
         </div>
       </div>
@@ -90,7 +98,7 @@
 
   <!-- Skills / Tools Carousel -->
   <section id="skills" class="section">
-    <h2>SKILLS & TOOLS</h2>
+    <h2 data-i18n="skills_title">SKILLS & TOOLS</h2>
     <div class="skills-carousel">
       <div class="skills-track">
         <div class="skill-card">
@@ -181,12 +189,12 @@
 
   <!-- Projects Section -->
   <section id="projects" class="section">
-    <h2>PROJECTS</h2>
+    <h2 data-i18n="projects_title">PROJECTS</h2>
 
     <div class="project-filters" role="group" aria-label="Filter projects">
-      <button type="button" class="filter-btn active" onclick="filterProjects('all', this)">ALL</button>
-      <button type="button" class="filter-btn" onclick="filterProjects('uni', this)">UNI PROJECTS</button>
-      <button type="button" class="filter-btn" onclick="filterProjects('jam', this)">GAME JAMS</button>
+      <button type="button" class="filter-btn active" onclick="filterProjects('all', this)" data-i18n="filter_all">ALL</button>
+      <button type="button" class="filter-btn" onclick="filterProjects('uni', this)" data-i18n="filter_uni">UNI PROJECTS</button>
+      <button type="button" class="filter-btn" onclick="filterProjects('jam', this)" data-i18n="filter_jam">GAME JAMS</button>
     </div>
 
     <div id="projects-grid" class="grid-projectes">
@@ -207,13 +215,13 @@
               <span class="award-event">Premis Ludi 2026</span>
             </div>
           </div>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_ESTIK_desc">
             ESTIK is an action and skill video game inspired by field hockey, where the player must overcome a series of dynamic levels.
             The goal of each stage is to guide the ball into the goal while overcoming a wide variety of environmental
             obstacles and challenges that will test the player's precision, trajectory calculation, and mental agility.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('ESTIK')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('ESTIK')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -234,13 +242,13 @@
               <span class="award-event">IndieDevDay · SAGA Game Fest 2026</span>
             </div>
           </div>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_sonOfIthaca_desc">
             Son of Ithaca is an action-adventure game based on The Odyssey, where you play as Telemachus searching for his lost father, Odysseus.
             With the help of Athena, goddess of wisdom, travel to a mysterious island and explore it to obtain new powers from the almighty gods in the form of equippable masks,
             then open the portal to the Underworld and face the final challenges.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('sonOfIthaca')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('sonOfIthaca')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -262,13 +270,13 @@
               <span class="award-event">9th Gran CITM Game Jam</span>
             </div>
           </div>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_odossea_desc">
             A physics-driven cooperative puzzle-platformer centered around character-splitting mechanics.
             Players must coordinate actions, leverage unique individual properties,
             and synchronize movements to navigate complex level hazards and complete their collaborative journey.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('odossea')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('odossea')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -282,13 +290,13 @@
         </div>
         <div class="project-content">
           <h3>PARAULES MÀGIQUES</h3>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_paraulesMagiques_desc">
             Paraules Màgiques is an educational children's game created by Torrats Games where you help the Bruixa Avorrida find her lost mice.
             Drag the correct letters to form words, use the owl's hints if you get stuck, and beat three difficulty levels.
             Furthermore, you can unlock a time trial mode to test your mental agility and vocabulary.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('paraulesMagiques')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('paraulesMagiques')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -302,13 +310,13 @@
         </div>
         <div class="project-content">
           <h3>DEFEND THE MOON</h3>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_defendThemoon_desc">
             A VR turret defense game developed in Unity for Meta Quest.
             Players operate four physical control stations with interactive joysticks to manage turret rotation,
             weapon overheat, and enemy waves.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('defendThemoon')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('defendThemoon')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -322,11 +330,11 @@
         </div>
         <div class="project-content">
           <h3>MEDIEVAL TAVERN ENVIRONMENT</h3>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_medievalTavern_desc">
             A real-time 3D environment focusing on modular architecture, high-to-low poly workflows, PBR materials, and cinematic lighting setup.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('medievalTavern')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('medievalTavern')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -340,14 +348,14 @@
         </div>
         <div class="project-content">
           <h3>KIM'S UNDERWORLD</h3>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_kimsUnderworld_desc">
             Kim's Underworld is a 2D Metroidvania platformer with a detailed pixel art aesthetic.
             The story follows Kim, a young climber who descends into the underworld to find her lost father.
             The game focuses on exploring a cavernous world, using a unique pickaxe climbing mechanic to navigate its challenging levels.
             Throughout her journey, Kim will confront creatures and bosses while uncovering an emotional narrative about loss and overcoming the different stages of grief.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('kimsUnderworld')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('kimsUnderworld')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -361,12 +369,12 @@
         </div>
         <div class="project-content">
           <h3>GOD OF WAR – LEVEL BLOCKOUT</h3>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_godOfWarBlockout_desc">
             Blockout recreation of the narrative tutorial focused on level design, pacing curves, spatial camera metrics,
             and gameplay mechanics in Unreal Engine.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('godOfWarBlockout')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('godOfWarBlockout')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
@@ -380,18 +388,18 @@
         </div>
         <div class="project-content">
           <h3>RACING GAME</h3>
-          <p class="project-desc">
+          <p class="project-desc" data-i18n="proj_racingGame_desc">
             Racing Game is a uni project made for the Physics subject. The game is a two-player pixel art racing game based on the F1 championship.
           </p>
           <div class="project-footer">
-            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('racingGame')">View Project</button>
+            <button class="btn-view" onclick="event.stopPropagation(); openProjectModal('racingGame')" data-i18n="btn_view_project">View Project</button>
           </div>
         </div>
       </article>
     </div>
 
     <div class="projects-toggle-wrapper">
-      <button id="toggle-projects-btn" class="btn-secondary" onclick="toggleMoreProjects()">
+      <button id="toggle-projects-btn" class="btn-secondary" onclick="toggleMoreProjects()" data-i18n="btn_view_all">
         View All Projects
       </button>
     </div>
@@ -401,9 +409,9 @@
   <section id="contact" class="section contact-section">
     <div class="contact-card">
       <div class="contact-header">
-        <span class="contact-tag">Get in Touch</span>
-        <h2 class="contact-title">LET'S BUILD SOMETHING GREAT TOGETHER</h2>
-        <p class="contact-desc">
+        <span class="contact-tag" data-i18n="contact_tag">Get in Touch</span>
+        <h2 class="contact-title" data-i18n="contact_title">LET'S BUILD SOMETHING GREAT TOGETHER</h2>
+        <p class="contact-desc" data-i18n="contact_desc">
           I am currently looking for new opportunities, internships, or studio collaborations.
           Feel free to send me a message directly or connect through my social profiles.
         </p>
@@ -415,27 +423,27 @@
 
         <div class="form-group-row">
           <div class="form-group">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <label for="name" data-i18n="form_name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" data-i18n-placeholder="form_name_ph" required>
           </div>
           <div class="form-group">
-            <label for="email">Your Email</label>
+            <label for="email" data-i18n="form_email">Your Email</label>
             <input type="email" id="email" name="email" placeholder="name@example.com" required>
           </div>
         </div>
 
         <div class="form-group">
-          <label for="subject">Subject</label>
-          <input type="text" id="subject" name="custom_subject" placeholder="Subject" required>
+          <label for="subject" data-i18n="form_subject">Subject</label>
+          <input type="text" id="subject" name="custom_subject" placeholder="Subject" data-i18n-placeholder="form_subject_ph" required>
         </div>
 
         <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          <label for="message" data-i18n="form_message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." data-i18n-placeholder="form_message_ph" required></textarea>
         </div>
 
         <button type="submit" class="btn-contact-submit">
-          <span>Send Message</span>
+          <span data-i18n="form_send">Send Message</span>
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="22" y1="2" x2="11" y2="13"></line>
             <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
