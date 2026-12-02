@@ -6,6 +6,11 @@ const projectsDetails = {
       ca: "Level Designer, Artista d'UI i Artista 3D",
       es: "Level Designer, Artista de UI y Artista 3D"
     },
+    description: {
+      en: "ESTIK is an action and skill video game inspired by field hockey, where the player must overcome a series of dynamic levels. The goal of each stage is to guide the ball into the goal while overcoming a wide variety of environmental obstacles and challenges that will test the player's precision, trajectory calculation, and mental agility.",
+      ca: "ESTIK és un videojoc d'acció i habilitat inspirat en l'hoquei herba, on el jugador ha de superar una sèrie de nivells dinàmics. L'objectiu de cada fase és guiar la pilota fins a la porteria superant una gran varietat d'obstacles ambientals i reptes que posaran a prova la precisió, el càlcul de trajectòries i l'agilitat mental.",
+      es: "ESTIK es un videojuego de acción y habilidad inspirado en el hockey hierba, donde el jugador debe superar una serie de niveles dinámicos. El objetivo de cada fase es guiar la bola hasta la portería superando una gran variedad de obstáculos ambientales y retos que pondrán a prueba la precisión, el cálculo de trayectorias y la agilidad mental."
+    },
     modalBgImg: "img/ESTIK/bkg.png",
     award: {
       logos: ["img/ludi.png", "img/larian.png"],
@@ -78,6 +83,11 @@ const projectsDetails = {
       ca: "Artista 3D i Level Designer",
       es: "Artista 3D y Level Designer"
     },
+    description: {
+      en: "Son of Ithaca is an action-adventure game based on The Odyssey, where you play as Telemachus searching for his lost father, Odysseus. With the help of Athena, goddess of wisdom, travel to a mysterious island and explore it to obtain new powers from the almighty gods in the form of equippable masks, then open the portal to the Underworld and face the final challenges.",
+      ca: "Son of Ithaca és un joc d'acció i aventura basat en L'Odissea, on encarnes Telèmac buscant el seu pare desaparegut, Odisseu. Amb l'ajuda d'Atena, deessa de la saviesa, viatja a una illa misteriosa i explora-la per obtenir nous poders dels déus en forma de màscares equipables, obrir el portal a l'Inframón i afrontar els reptes finals.",
+      es: "Son of Ithaca es un juego de acción y aventura basado en La Odisea, donde encarnas a Telémaco buscando a su padre desaparecido, Odiseo. Con la ayuda de Atenea, diosa de la sabiduría, viaja a una isla misteriosa y explórala para obtener nuevos poderes de los dioses en forma de máscaras equipables, abrir el portal al Inframundo y afrontar los retos finales."
+    },
     modalBgImg: "img/SonOfithaca/cap11.png",
     award: {
       logos: ["img/IndieDevDay.png"],
@@ -125,6 +135,11 @@ const projectsDetails = {
       en: "Level Designer & Game Designer",
       ca: "Level Designer i Game Designer",
       es: "Level Designer y Game Designer"
+    },
+    description: {
+      en: "A physics-driven cooperative puzzle-platformer centered around character-splitting mechanics. Players must coordinate actions, leverage unique individual properties, and synchronize movements to navigate complex level hazards and complete their collaborative journey.",
+      ca: "Un joc cooperatiu de puzles i plataformes basat en la física i centrat en mecàniques de divisió de personatges. Els jugadors han de coordinar accions, aprofitar propietats individuals úniques i sincronitzar moviments per superar perills complexos.",
+      es: "Un juego cooperativo de puzles y plataformas basado en la física y centrado en mecánicas de división de personajes. Los jugadores deben coordinar acciones, aprovechar propiedades individuales únicas y sincronizar movimientos para superar peligros complejos."
     },
     modalBgImg: "img/Odossea/bkg.png",
     award: {
@@ -198,6 +213,11 @@ const projectsDetails = {
       ca: "Dissenyador UI/UX",
       es: "Diseñador UI/UX"
     },
+    description: {
+      en: "Paraules Màgiques is an educational children's game created by Torrats Games where you help the Bruixa Avorrida find her lost mice. Drag the correct letters to form words, use the owl's hints if you get stuck, and beat three difficulty levels. Furthermore, you can unlock a time trial mode to test your mental agility and vocabulary.",
+      ca: "Paraules Màgiques és un joc educatiu infantil creat per Torrats Games on ajudes la Bruixa Avorrida a trobar els seus ratolins perduts. Arrossega les lletres correctes per formar paraules, fes servir les pistes del mussol si t'encalles i supera tres nivells de dificultat, a més d'un mode contrarellotge.",
+      es: "Paraules Màgiques es un juego educativo infantil creado por Torrats Games donde ayudas a la Bruixa Avorrida a encontrar sus ratones perdidos. Arrastra las letras correctas para formar palabras, usa las pistas del búho si te atascas y supera tres niveles de dificultad, además de un modo contrarreloj."
+    },
     modalBgImg: "img/PM/bkg.png",
     videoSrc: "vid/ParaulesMagiques.mp4",
     teamSize: "3",
@@ -241,6 +261,11 @@ const projectsDetails = {
       ca: "Desenvolupador VR",
       es: "Desarrollador VR"
     },
+    description: {
+      en: "A VR turret defense game developed in Unity for Meta Quest. Players operate four physical control stations with interactive joysticks to manage turret rotation, weapon overheat, and enemy waves.",
+      ca: "Un joc de defensa de torretes en realitat virtual desenvolupat amb Unity per a Meta Quest. Els jugadors operen quatre estacions de control físiques amb joysticks interactius per gestionar la rotació, el sobreescalfament i les onades d'enemics.",
+      es: "Un juego de defensa de torretas en realidad virtual desarrollado con Unity para Meta Quest. Los jugadores operan cuatro estaciones de control físicas con joysticks interactivos para gestionar la rotación, el sobrecalentamiento y las oleadas de enemigos."
+    },
     modalBgImg: "img/DTM/bkg.png",
     videoSrc: "vid/Defend_the_moon.mp4",
     teamSize: "4",
@@ -283,6 +308,11 @@ const projectsDetails = {
       en: "Project Lead & Environment Artist",
       ca: "Cap de Projecte i Environment Artist",
       es: "Jefe de Proyecto y Environment Artist"
+    },
+    description: {
+      en: "A real-time 3D environment focusing on modular architecture, high-to-low poly workflows, PBR materials, and cinematic lighting setup.",
+      ca: "Un entorn 3D en temps real centrat en l'arquitectura modular, fluxos de treball high-to-low poly, materials PBR i il·luminació cinemàtica.",
+      es: "Un entorno 3D en tiempo real centrado en la arquitectura modular, flujos de trabajo high-to-low poly, materiales PBR e iluminación cinemática."
     },
     modalBgImg: "img/tavern/cap3.png",
     videoSrc: "vid/Tavern.mp4",
@@ -334,6 +364,11 @@ const projectsDetails = {
       ca: "Level Designer",
       es: "Level Designer"
     },
+    description: {
+      en: "Kim's Underworld is a 2D Metroidvania platformer with a detailed pixel art aesthetic. The story follows Kim, a young climber who descends into the underworld to find her lost father. The game focuses on exploring a cavernous world, using a unique pickaxe climbing mechanic to navigate its challenging levels. Throughout her journey, Kim will confront creatures and bosses while uncovering an emotional narrative about loss and overcoming the different stages of grief.",
+      ca: "Kim's Underworld és un joc de plataformes Metroidvania en 2D amb estètica pixel art detallada. Segueix la Kim, una jove escaladora que descendeix a l'inframón per trobar el seu pare perdut fent servir una mecànica única d'escalada amb piolet.",
+      es: "Kim's Underworld es un juego de plataformas Metroidvania en 2D con estética pixel art detallada. Sigue a Kim, una joven escaladora que desciende al inframundo para encontrar a su padre perdido usando una mecánica única de escalada con piolet."
+    },
     modalBgImg: "img/kims.png",
     videoSrc: "vid/KimsUnderworld.mp4",
     teamSize: "19",
@@ -364,6 +399,11 @@ const projectsDetails = {
       en: "Level Designer & Blueprint Scripter",
       ca: "Level Designer i Blueprint Scripter",
       es: "Level Designer y Blueprint Scripter"
+    },
+    description: {
+      en: "Blockout recreation of the narrative tutorial focused on level design, pacing curves, spatial camera metrics, and gameplay mechanics in Unreal Engine.",
+      ca: "Recreació en blockout del tutorial narratiu centrada en el disseny de nivells, corbes de ritme, mètriques espacials de càmera i mecàniques de joc a Unreal Engine.",
+      es: "Recreación en blockout del tutorial narrativo centrada en el diseño de niveles, curvas de ritmo, métricas espaciales de cámara y mecánicas de juego en Unreal Engine."
     },
     modalBgImg: "img/GOW/bkg.png",
     videoSrc: "vid/GOW.mp4",
@@ -412,6 +452,11 @@ const projectsDetails = {
       en: "UI/UX Designer & Programmer",
       ca: "Dissenyador UI/UX i Programador",
       es: "Diseñador UI/UX y Programador"
+    },
+    description: {
+      en: "Racing Game is a uni project made for the Physics subject. The game is a two-player pixel art racing game based on the F1 championship.",
+      ca: "Racing Game és un projecte universitari creat per a l'assignatura de Física. És un joc de curses pixel art per a dos jugadors basat en el campionat de F1.",
+      es: "Racing Game es un proyecto universitario creado para la asignatura de Física. Es un juego de carreras pixel art para dos jugadores basado en el campeonato de F1."
     },
     modalBgImg: "img/racinggame/bkg.png",
     videoSrc: "vid/Racing-Game.mp4",
@@ -517,6 +562,7 @@ const translations = {
     form_message_ph: "Write your message here...",
     form_send: "Send Message",
     modal_role: "Role",
+    modal_description: "DESCRIPTION",
     modal_contributions: "MY KEY CONTRIBUTIONS",
     modal_showcase: "SHOWCASE",
     modal_team: "TEAM & CREDITS",
@@ -526,15 +572,6 @@ const translations = {
     modal_view_artstation: "View on ArtStation",
     modal_view_doc: "View Documentation",
     modal_download_build: "Download Build",
-    proj_ESTIK_desc: "ESTIK is an action and skill video game inspired by field hockey, where the player must overcome a series of dynamic levels. The goal of each stage is to guide the ball into the goal while overcoming a wide variety of environmental obstacles and challenges that will test the player's precision, trajectory calculation, and mental agility.",
-    proj_sonOfIthaca_desc: "Son of Ithaca is an action-adventure game based on The Odyssey, where you play as Telemachus searching for his lost father, Odysseus. With the help of Athena, goddess of wisdom, travel to a mysterious island and explore it to obtain new powers from the almighty gods in the form of equippable masks, then open the portal to the Underworld and face the final challenges.",
-    proj_odossea_desc: "A physics-driven cooperative puzzle-platformer centered around character-splitting mechanics. Players must coordinate actions, leverage unique individual properties, and synchronize movements to navigate complex level hazards and complete their collaborative journey.",
-    proj_paraulesMagiques_desc: "Paraules Màgiques is an educational children's game created by Torrats Games where you help the Bruixa Avorrida find her lost mice. Drag the correct letters to form words, use the owl's hints if you get stuck, and beat three difficulty levels. Furthermore, you can unlock a time trial mode to test your mental agility and vocabulary.",
-    proj_defendThemoon_desc: "A VR turret defense game developed in Unity for Meta Quest. Players operate four physical control stations with interactive joysticks to manage turret rotation, weapon overheat, and enemy waves.",
-    proj_medievalTavern_desc: "A real-time 3D environment focusing on modular architecture, high-to-low poly workflows, PBR materials, and cinematic lighting setup.",
-    proj_kimsUnderworld_desc: "Kim's Underworld is a 2D Metroidvania platformer with a detailed pixel art aesthetic. The story follows Kim, a young climber who descends into the underworld to find her lost father. The game focuses on exploring a cavernous world, using a unique pickaxe climbing mechanic to navigate its challenging levels. Throughout her journey, Kim will confront creatures and bosses while uncovering an emotional narrative about loss and overcoming the different stages of grief.",
-    proj_godOfWarBlockout_desc: "Blockout recreation of the narrative tutorial focused on level design, pacing curves, spatial camera metrics, and gameplay mechanics in Unreal Engine.",
-    proj_racingGame_desc: "Racing Game is a uni project made for the Physics subject. The game is a two-player pixel art racing game based on the F1 championship.",
     contrib_ESTIK: [
       "Designed and developed almost all game levels, defining gameplay flow, level progression, dynamic obstacles, and trajectory mechanics.",
       "Created the game’s overall setting and decorated environments to build cohesive, low-poly comedic stages.",
@@ -624,6 +661,7 @@ const translations = {
     form_message_ph: "Escriu el teu missatge aquí...",
     form_send: "Enviar Missatge",
     modal_role: "Rol",
+    modal_description: "DESCRIPCIÓ",
     modal_contributions: "CONTRIBUCIONS CLAU",
     modal_showcase: "GALERIA",
     modal_team: "EQUIP I CRÈDITS",
@@ -633,15 +671,6 @@ const translations = {
     modal_view_artstation: "Veure a ArtStation",
     modal_view_doc: "Veure Documentació",
     modal_download_build: "Descarregar Build",
-    proj_ESTIK_desc: "ESTIK és un videojoc d'acció i habilitat inspirat en l'hoquei herba, on el jugador ha de superar una sèrie de nivells dinàmics. L'objectiu de cada fase és guiar la pilota fins a la porteria superant una gran varietat d'obstacles ambientals i reptes que posaran a prova la precisió, el càlcul de trajectòries i l'agilitat mental.",
-    proj_sonOfIthaca_desc: "Son of Ithaca és un joc d'acció i aventura basat en L'Odissea, on encarnes Telèmac buscant el seu pare desaparegut, Odisseu. Amb l'ajuda d'Atena, deessa de la saviesa, viatja a una illa misteriosa i explora-la per obtenir nous poders dels déus en forma de màscares equipables, obrir el portal a l'Inframón i afrontar els reptes finals.",
-    proj_odossea_desc: "Un joc cooperatiu de puzles i plataformes basat en la física i centrat en mecàniques de divisió de personatges. Els jugadors han de coordinar accions, aprofitar propietats individuals úniques i sincronitzar moviments per superar perills complexos.",
-    proj_paraulesMagiques_desc: "Paraules Màgiques és un joc educatiu infantil creat per Torrats Games on ajudes la Bruixa Avorrida a trobar els seus ratolins perduts. Arrossega les lletres correctes per formar paraules, fes servir les pistes del mussol si t'encalles i supera tres nivells de dificultat, a més d'un mode contrarellotge.",
-    proj_defendThemoon_desc: "Un joc de defensa de torretes en realitat virtual desenvolupat amb Unity per a Meta Quest. Els jugadors operen quatre estacions de control físiques amb joysticks interactius per gestionar la rotació, el sobreescalfament i les onades d'enemics.",
-    proj_medievalTavern_desc: "Un entorn 3D en temps real centrat en l'arquitectura modular, fluxos de treball high-to-low poly, materials PBR i il·luminació cinemàtica.",
-    proj_kimsUnderworld_desc: "Kim's Underworld és un joc de plataformes Metroidvania en 2D amb estètica pixel art detallada. Segueix la Kim, una jove escaladora que descendeix a l'inframón per trobar el seu pare perdut fent servir una mecànica única d'escalada amb piolet.",
-    proj_godOfWarBlockout_desc: "Recreació en blockout del tutorial narratiu centrada en el disseny de nivells, corbes de ritme, mètriques espacials de càmera i mecàniques de joc a Unreal Engine.",
-    proj_racingGame_desc: "Racing Game és un projecte universitari creat per a l'assignatura de Física. És un joc de curses pixel art per a dos jugadors basat en el campionat de F1.",
     contrib_ESTIK: [
       "Disseny i desenvolupament de gairebé tots els nivells del joc, definint el flux de joc, la progressió, els obstacles dinàmics i les mecàniques de trajectòria.",
       "Creació de l'ambientació general i decoració d'entorns per construir escenaris còmics low-poly coherents.",
@@ -731,6 +760,7 @@ const translations = {
     form_message_ph: "Escribe tu mensaje aquí...",
     form_send: "Enviar Mensaje",
     modal_role: "Rol",
+    modal_description: "DESCRIPCIÓN",
     modal_contributions: "CONTRIBUCIONES CLAVE",
     modal_showcase: "GALERÍA",
     modal_team: "EQUIPO Y CRÉDITOS",
@@ -740,15 +770,6 @@ const translations = {
     modal_view_artstation: "Ver en ArtStation",
     modal_view_doc: "Ver Documentación",
     modal_download_build: "Descargar Build",
-    proj_ESTIK_desc: "ESTIK es un videojuego de acción y habilidad inspirado en el hockey hierba, donde el jugador debe superar una serie de niveles dinámicos. El objetivo de cada fase es guiar la bola hasta la portería superando obstáculos ambientales y retos que pondrán a prueba la precisión, el cálculo de trayectorias y la agilidad mental.",
-    proj_sonOfIthaca_desc: "Son of Ithaca es un juego de acción y aventura basado en La Odisea, donde encarnas a Telémaco buscando a su padre desaparecido, Odiseo. Con la ayuda de Atenea, diosa de la sabiduría, viaja a una isla misteriosa y explórala para obtener nuevos poderes de los dioses en forma de máscaras equipables, abrir el portal al Inframundo y afrontar los retos finales.",
-    proj_odossea_desc: "Un juego cooperativo de puzles y plataformas basado en la física y centrado en mecánicas de división de personajes. Los jugadores deben coordinar acciones, aprovechar propiedades individuales únicas y sincronizar movimientos para superar peligros complejos.",
-    proj_paraulesMagiques_desc: "Paraules Màgiques es un juego educativo infantil creado por Torrats Games donde ayudas a la Bruixa Avorrida a encontrar sus ratones perdidos. Arrastra las letras correctas para formar palabras, usa las pistas del búho si te atascas y supera tres niveles de dificultad, además de un modo contrarreloj.",
-    proj_defendThemoon_desc: "Un juego de defensa de torretas en realidad virtual desarrollado con Unity para Meta Quest. Los jugadores operan cuatro estaciones de control físicas con joysticks interactivos para gestionar la rotación, el sobrecalentamiento y las oleadas de enemigos.",
-    proj_medievalTavern_desc: "Un entorno 3D en tiempo real centrado en la arquitectura modular, flujos de trabajo high-to-low poly, materiales PBR e iluminación cinemática.",
-    proj_kimsUnderworld_desc: "Kim's Underworld es un juego de plataformas Metroidvania en 2D con estética pixel art detallada. Sigue a Kim, una joven escaladora que desciende al inframundo para encontrar a su padre perdido usando una mecánica única de escalada con piolet.",
-    proj_godOfWarBlockout_desc: "Recreación en blockout del tutorial narrativo centrada en el diseño de niveles, curvas de ritmo, métricas espaciales de cámara y mecánicas de juego en Unreal Engine.",
-    proj_racingGame_desc: "Racing Game es un proyecto universitario creado para la asignatura de Física. Es un juego de carreras pixel art para dos jugadores basado en el campeonato de F1.",
     contrib_ESTIK: [
       "Diseño y desarrollo de casi todos los niveles del juego, definiendo el flujo de juego, la progresión, los obstáculos dinámicos y las mecánicas de trayectoria.",
       "Creación de la ambientación general y decoración de entornos para construir escenarios cómicos low-poly coherentes.",
@@ -770,7 +791,7 @@ const translations = {
     contrib_paraulesMagiques: [
       "Flujo de juego y progresión dinámica de los puzles de palabras.",
       "Diseño y estructuración de interfaces limpias y accesibles para jugar en navegador.",
-      "Implementación de sistemas de canvas responsivos, feedback de joc y señales de audio."
+      "Implementación de sistemas de canvas responsivos, feedback de juego y señales de audio."
     ],
     contrib_defendThemoon: [
       "Implementación de interacciones físicas en VR con Meta XR Building Blocks, incluyendo joysticks táctiles, botones físicos de inicio e interacciones Poke y Ray.",
@@ -809,6 +830,17 @@ function resolveLocalizedText(val, lang = currentLang) {
   return val[lang] || val.en || "";
 }
 
+function syncProjectCardDescriptions(lang = currentLang) {
+  Object.entries(projectsDetails).forEach(([projectId, project]) => {
+    const descText = resolveLocalizedText(project.description, lang);
+    if (!descText) return;
+
+    const card = document.querySelector(`.project-card[onclick*="'${projectId}'"]`);
+    const descEl = card ? card.querySelector(".project-desc") : null;
+    if (descEl) descEl.textContent = descText;
+  });
+}
+
 function setLanguage(lang) {
   if (!translations[lang]) return;
   currentLang = lang;
@@ -831,6 +863,8 @@ function setLanguage(lang) {
     if (t[key] !== undefined) el.placeholder = t[key];
   });
 
+  syncProjectCardDescriptions(lang);
+
   const grid = document.getElementById("projects-grid");
   const toggleBtn = document.getElementById("toggle-projects-btn");
   if (grid && toggleBtn) {
@@ -849,6 +883,7 @@ function openProjectModal(projectId) {
 
   activeModalProjectId = projectId;
   currentUiSlide = 0;
+  const projectDesc = resolveLocalizedText(project.description);
   const t = translations[currentLang] || translations.en;
 
   const modalOverlay = document.getElementById("project-modal");
@@ -902,6 +937,11 @@ function openProjectModal(projectId) {
          ${devTimeText ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>${devTimeText}</span></div>` : ""}
          ${project.techStack ? `<div class="meta-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg><span>${project.techStack}</span></div>` : ""}
        </div>`
+    : "";
+
+  const descriptionSectionHtml = projectDesc
+    ? `<h3 class="modal-section-title">${t.modal_description}</h3>
+       <p class="modal-desc">${projectDesc}</p>`
     : "";
 
   const contributionsList = t[`contrib_${projectId}`] || translations.en[`contrib_${projectId}`] || [];
@@ -1037,6 +1077,7 @@ function openProjectModal(projectId) {
     ${awardHtml}
     ${mediaHtml}
     ${metaBarHtml}
+    ${descriptionSectionHtml}
     <h3 class="modal-section-title">${t.modal_contributions}</h3>
     <ul class="modal-list">
       ${contributionsList.map(item => `<li>${item}</li>`).join("")}
