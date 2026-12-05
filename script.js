@@ -830,6 +830,20 @@ function resolveLocalizedText(val, lang = currentLang) {
   return val[lang] || val.en || "";
 }
 
+function getNavigableProjectKeys() {
+  const allKeys = Object.keys(projectsDetails);
+  if (!activeProjectFilter || activeProjectFilter === "all") {
+    return allKeys;
+  }
+
+  const filteredKeys = allKeys.filter((key) => {
+    const card = document.querySelector(`.project-card[onclick*="'${key}'"]`);
+    return card && card.dataset.category === activeProjectFilter;
+  });
+
+  return filteredKeys.length > 0 ? filteredKeys : allKeys;
+}
+
 function syncProjectCardDescriptions(lang = currentLang) {
   Object.entries(projectsDetails).forEach(([projectId, project]) => {
     const descText = resolveLocalizedText(project.description, lang);
@@ -893,10 +907,11 @@ function openProjectModal(projectId) {
   const modalContainer = modalOverlay.querySelector(".modal-container");
   if (modalContainer) modalContainer.scrollTop = 0;
 
-  const projectKeys = Object.keys(projectsDetails);
+  const projectKeys = getNavigableProjectKeys();
   const currentIndex = projectKeys.indexOf(projectId);
-  const prevKey = projectKeys[(currentIndex - 1 + projectKeys.length) % projectKeys.length];
-  const nextKey = projectKeys[(currentIndex + 1) % projectKeys.length];
+  const safeIndex = currentIndex !== -1 ? currentIndex : 0;
+  const prevKey = projectKeys[(safeIndex - 1 + projectKeys.length) % projectKeys.length];
+  const nextKey = projectKeys[(safeIndex + 1) % projectKeys.length];
 
   if (project.modalBgImg) {
     modalOverlay.style.backgroundImage = `linear-gradient(rgba(10, 12, 18, 0.22), rgba(10, 12, 18, 0.35)), url('${project.modalBgImg}')`;
