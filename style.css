@@ -1808,23 +1808,51 @@ body.cursor-hover .star-cursor-dot {
    14. GALERIA UI & PHOTOSHOP (TÍTOL SOBRE LA IMATGE)
    ========================================================================== */
 .ui-media-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  display: flex;
+  flex-wrap: nowrap;
   gap: 1.25rem;
   margin-top: 1.25rem;
-  max-width: 920px; /* Quita o sube este límite si quieres que ocupe todo el ancho */
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 0.75rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Edge / IE */
+}
+
+.ui-media-grid::-webkit-scrollbar {
+  display: none; /* Chrome / Safari / Edge */
+}
+
+.ui-media-grid.is-loop,
+.ui-media-grid.is-dragging {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+.ui-media-grid.is-dragging {
+  cursor: grabbing;
+}
+
+.ui-media-grid.is-dragging .ui-media-card {
+  pointer-events: none;
 }
 
 .ui-media-card {
   position: relative;
+  flex: 0 0 380px;
   aspect-ratio: 16 / 10;
-  max-height: 280px;
+  max-height: 260px;
+  scroll-snap-align: start;
   border-radius: 12px;
   overflow: hidden;
   cursor: pointer;
   border: 1px solid var(--border-color);
   background-color: var(--color-dark);
   box-shadow: var(--shadow-sm);
+  user-select: none;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -1949,7 +1977,8 @@ body.cursor-hover .star-cursor-dot {
 }
 
 @media (max-width: 650px) {
-  .ui-media-grid {
-    grid-template-columns: 1fr;
+  .ui-media-card {
+    flex: 0 0 82vw;
+    max-height: none;
   }
 }

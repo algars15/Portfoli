@@ -533,6 +533,7 @@ const uiStudies = [
     title: { en: "MAYAN SLASH UI", ca: "MAYAN SLASH UI", es: "MAYAN SLASH UI" },
     desc: { en: "Photoshop · Menu design", ca: "Photoshop · Disseny de menú", es: "Photoshop · Diseño de menú" }
   }
+ 
 ];
 let currentLang = localStorage.getItem("portfolio_lang") || "en";
 let activeModalProjectId = null;
@@ -1231,18 +1232,40 @@ function renderUiGallery(lang = currentLang) {
   const grid = document.getElementById("ui-gallery-grid");
   if (!grid) return;
 
-  grid.innerHTML = uiStudies.map((item) => {
+  const buildCard = (item, isClone = false) => {
     const title = resolveLocalizedText(item.title, lang);
     const desc = resolveLocalizedText(item.desc, lang);
+    const safeTitle = title.replace(/'/g, "\\'");
+    const safeDesc = desc.replace(/'/g, "\\'");
     return `
-      <article class="ui-media-card" onclick="openLightbox('${item.img}', '${title.replace(/'/g, "\\'")}', '${desc.replace(/'/g, "\\'")}')">
-        <img src="${item.img}" alt="${title}" loading="lazy">
+      <article class="ui-media-card" ${isClone ? 'aria-hidden="true"' : ""} onclick="openLightbox('${item.img}', '${safeTitle}', '${safeDesc}')">
+        <img src="${item.img}" alt="${isClone ? "" : title}" loading="eager" decoding="async" draggable="false">
         <div class="ui-media-overlay">
           <h3>${title}</h3>
           <p>${desc}</p>
         </div>
       </article>`;
-  }).join("");
+  };
+
+  const prevLoop = grid.classList.contains("is-loop");
+  grid.classList.remove("is-loop");
+  delete grid.dataset.loopWidth;
+  grid.innerHTML = uiStudies.map((item) => buildCard(item, false)).join("");
+
+  requestAnimationFrame(() => {
+    const hasOverflow = grid.scrollWidth > grid.clientWidth + 4;
+    if (!hasOverflow || uiStudies.length <= 1) return;
+
+    const baseWidth = grid.scrollWidth;
+    grid.innerHTML += uiStudies.map((item) => buildCard(item, true)).join("");
+    grid.dataset.loopWidth = String(baseWidth);
+    grid.classList.add("is-loop");
+
+    // Si ya estaba en loop tras un resize/cambio de idioma, conserva posición relativa
+    if (prevLoop && grid.scrollLeft >= baseWidth) {
+      grid.scrollLeft %= baseWidth;
+    }
+  });
 }
 
 function openLightbox(src, title, meta) {
@@ -1271,9 +1294,10 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     const modal = document.getElementById("project-modal");
     if (modal && modal.style.display === "flex") closeProjectModal();
+
+    const lightbox = document.getElementById("ui-lightbox");
+    if (lightbox && lightbox.classList.contains("is-open")) closeLightbox();
   }
-  const lightbox = document.getElementById("ui-lightbox");
-if (lightbox && lightbox.classList.contains("is-open")) closeLightbox();
 });
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -1398,6 +1422,99 @@ document.addEventListener("DOMContentLoaded", () => {
         el.addEventListener("mouseenter", () => document.body.classList.add("cursor-hover"));
         el.addEventListener("mouseleave", () => document.body.classList.remove("cursor-hover"));
       });
+  }
+
+ const uiGalleryGrid = document.getElementById("ui-gallery-grid");
+  if (uiGalleryGrid) {
+    let isDown = false;
+    let startX = 0;
+    let startScrollLeft = 0;
+    let hasDragged = false;
+    let isWrapping = false;
+
+    const getLoopWidth = () => Number(uiGalleryGrid.dataset.loopWidth || 0);
+
+    const wrapScrollIfNeeded = () => {
+      if (!uiGalleryGrid.classList.contains("is-loop") || isWrapping) return;
+      const loopWidth = getLoopWidth();
+      if (loopWidth <= 0) return;
+
+      const current = uiGalleryGrid.scrollLeft;
+      if (current >= loopWidth) {
+        isWrapping = true;
+        const delta = current - loopWidth;
+        uiGalleryGrid.scrollLeft = delta;
+        if (isDown) startScrollLeft -= loopWidth;
+        requestAnimationFrame(() => { isWrapping = false; });
+      } else if (current <= 0) {
+        isWrapping = true;
+        uiGalleryGrid.scrollLeft = loopWidth + current;
+        if (isDown) startScrollLeft += loopWidth;
+        requestAnimationFrame(() => { isWrapping = false; });
+      }
+    };
+
+    uiGalleryGrid.addEventListener("scroll", wrapScrollIfNeeded, { passive: true });
+
+    uiGalleryGrid.addEventListener("mousedown", (e) => {
+      if (e.button !== 0) return;
+      isDown = true;
+      hasDragged = false;
+      startX = e.clientX;
+      startScrollLeft = uiGalleryGrid.scrollLeft;
+    });
+
+    const stopDragging = () => {
+      if (!isDown) return;
+      isDown = false;
+      requestAnimationFrame(() => uiGalleryGrid.classList.remove("is-dragging"));
+    };
+
+    window.addEventListener("mouseup", stopDragging);
+    uiGalleryGrid.addEventListener("mouseleave", () => {
+      if (isDown) uiGalleryGrid.classList.add("is-dragging");
+    });
+
+    uiGalleryGrid.addEventListener("mousemove", (e) => {
+      if (!isDown) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 5) {
+        hasDragged = true;
+        uiGalleryGrid.classList.add("is-dragging");
+      }
+      if (hasDragged) {
+        e.preventDefault();
+        uiGalleryGrid.scrollLeft = startScrollLeft - dx * 1.1;
+        wrapScrollIfNeeded();
+      }
+    });
+
+    // Evita que un arrastre abra el lightbox por accidente
+    uiGalleryGrid.addEventListener("click", (e) => {
+      if (hasDragged) {
+        e.preventDefault();
+        e.stopPropagation();
+        hasDragged = false;
+      }
+    }, true);
+
+    uiGalleryGrid.addEventListener("wheel", (e) => {
+      if (uiGalleryGrid.scrollWidth <= uiGalleryGrid.clientWidth) return;
+      const delta = Math.abs(e.deltaY) > Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+      if (delta === 0) return;
+      e.preventDefault();
+      uiGalleryGrid.scrollLeft += delta;
+      wrapScrollIfNeeded();
+    }, { passive: false });
+
+    let lastWidth = uiGalleryGrid.clientWidth;
+    window.addEventListener("resize", () => {
+      const currentWidth = uiGalleryGrid.clientWidth;
+      if (Math.abs(currentWidth - lastWidth) > 20) {
+        lastWidth = currentWidth;
+        renderUiGallery(currentLang);
+      }
+    }, { passive: true });
   }
 
   setLanguage(currentLang);
