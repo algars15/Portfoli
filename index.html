@@ -405,6 +405,12 @@
     </div>
   </section>
 
+  <!-- UI & GAME HUD & MENUS Section -->
+  <section id="ui-gallery" class="section">
+    <h2 data-i18n="ui_gallery_title">UI &amp; GAME HUD & MENUS</h2>
+    <div id="ui-gallery-grid" class="ui-media-grid"></div>
+  </section>
+
   <!-- Contact Section -->
   <section id="contact" class="section contact-section">
     <div class="contact-card">
@@ -496,6 +502,18 @@
       <button class="modal-close" onclick="closeProjectModal()">&times;</button>
       <div id="modal-body"></div>
     </div>
+  </div>
+
+<!-- Lightbox for UI Studies -->
+  <div id="ui-lightbox" class="ui-lightbox" onclick="closeLightbox(event)">
+    <button type="button" class="ui-lightbox-close" onclick="closeLightbox()">&times;</button>
+    <figure class="ui-lightbox-content">
+      <img id="ui-lightbox-img" src="" alt="Preview">
+      <figcaption>
+        <strong id="ui-lightbox-title"></strong>
+        <span id="ui-lightbox-meta"></span>
+      </figcaption>
+    </figure>
   </div>
 
   <script src="script.js"></script>

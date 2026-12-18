@@ -518,7 +518,22 @@ const projectsDetails = {
     itchioLink: "https://mmiraa15.itch.io/racing-game"
   }
 };
-
+const uiStudies = [
+  {
+    id: "BRAWL STARS LOBBY",
+    img: "img/BrawlStars_GameMenu.png",
+    tool: "Photoshop",
+    title: { en: "BRAWL STARS LOBBY", ca: "LOBBY BRAWL STARS", es: "LOBBY BRAWL STARS" },
+    desc: { en: "Photoshop · HUD recreation", ca: "Photoshop · Recreació del HUD", es: "Photoshop · Recreación del HUD" }
+  },
+  {
+    id: "MAYAN SLASH UI & GAME MENUS",
+    img: "img/GAME_UI_MayanSlash.png",
+    tool: "Photoshop",
+    title: { en: "MAYAN SLASH UI", ca: "MAYAN SLASH UI", es: "MAYAN SLASH UI" },
+    desc: { en: "Photoshop · Menu design", ca: "Photoshop · Disseny de menú", es: "Photoshop · Diseño de menú" }
+  }
+];
 let currentLang = localStorage.getItem("portfolio_lang") || "en";
 let activeModalProjectId = null;
 let currentUiSlide = 0;
@@ -571,6 +586,7 @@ const translations = {
     modal_view_artstation: "View on ArtStation",
     modal_view_doc: "View Documentation",
     modal_download_build: "Download Build",
+    ui_gallery_title: "UI WORKS ",
     contrib_ESTIK: [
       "Designed and developed almost all game levels, defining gameplay flow, level progression, dynamic obstacles, and trajectory mechanics.",
       "Created the game’s overall setting and decorated environments to build cohesive, low-poly comedic stages.",
@@ -631,6 +647,8 @@ const translations = {
     about_title: "<strong>HOLA!</strong> SOC EN MARTÍ",
     about_desc: "Estudiant d'últim curs del Grau en Disseny i Desenvolupament de Videojocs al <strong>CITM (UPC)</strong>, especialitzat en <strong>UI/UX, Level Design i Art 3D</strong>. Treballo en totes les fases de creació de l'entorn i la interfície: des del disseny de fluxos i pantalles en <strong>Photoshop</strong> o el blockout de nivells, fins al modelatge 3D modular i la seva integració final en <strong>Unity i Unreal Engine</strong>. També tinc experiència fent playtesting i QA.",    meta_status_label: "Estat:",
     meta_status_val: "Disponible per a pràctiques",
+    meta_loc_label: "Ubicació:",
+    meta_loc_val: "Barcelona, Espanya",
     meta_lang_label: "Idiomes:",
     meta_lang_val: "Català, Castellà, Anglès",
     btn_cv: "Descarregar CV",
@@ -646,7 +664,7 @@ const translations = {
     btn_view_all: "Veure Tots els Projectes",
     btn_show_less: "Mostrar Menys",
     contact_tag: "Contacta",
-    contact_title: "CREEM ALGUNA COSA GRAN JUNTS",
+    contact_title: "CREEM ALGUNA COSA JUNTS",
     contact_desc: "Actualment busco noves oportunitats, pràctiques o col·laboracions amb estudis. No dubtis a enviar-me un missatge directament o connectar a través de les meves xarxes.",
     form_name: "El teu nom",
     form_name_ph: "El teu nom",
@@ -667,6 +685,7 @@ const translations = {
     modal_view_artstation: "Veure a ArtStation",
     modal_view_doc: "Veure Documentació",
     modal_download_build: "Descarregar Build",
+    ui_gallery_title: "TREBALLS DE UI",
     contrib_ESTIK: [
       "Disseny i desenvolupament de gairebé tots els nivells del joc, definint el flux de joc, la progressió, els obstacles dinàmics i les mecàniques de trajectòria.",
       "Creació de l'ambientació general i decoració d'entorns per construir escenaris còmics low-poly coherents.",
@@ -765,6 +784,7 @@ const translations = {
     modal_view_artstation: "Ver en ArtStation",
     modal_view_doc: "Ver Documentación",
     modal_download_build: "Descargar Build",
+    ui_gallery_title: "TRABAJOS DE UI",
     contrib_ESTIK: [
       "Diseño y desarrollo de casi todos los niveles del juego, definiendo el flujo de juego, la progresión, los obstáculos dinámicos y las mecánicas de trayectoria.",
       "Creación de la ambientación general y decoración de entornos para construir escenarios cómicos low-poly coherentes.",
@@ -873,7 +893,7 @@ function setLanguage(lang) {
   });
 
   syncProjectCardDescriptions(lang);
-
+  renderUiGallery(lang);
   const grid = document.getElementById("projects-grid");
   const toggleBtn = document.getElementById("toggle-projects-btn");
   if (grid && toggleBtn) {
@@ -1207,12 +1227,53 @@ function goToUiSlide(targetIndex, projectId) {
   if (targetIndex === currentUiSlide) return;
   renderSlideState(targetIndex, projectId, targetIndex > currentUiSlide ? 1 : -1);
 }
+function renderUiGallery(lang = currentLang) {
+  const grid = document.getElementById("ui-gallery-grid");
+  if (!grid) return;
+
+  grid.innerHTML = uiStudies.map((item) => {
+    const title = resolveLocalizedText(item.title, lang);
+    const desc = resolveLocalizedText(item.desc, lang);
+    return `
+      <article class="ui-media-card" onclick="openLightbox('${item.img}', '${title.replace(/'/g, "\\'")}', '${desc.replace(/'/g, "\\'")}')">
+        <img src="${item.img}" alt="${title}" loading="lazy">
+        <div class="ui-media-overlay">
+          <h3>${title}</h3>
+          <p>${desc}</p>
+        </div>
+      </article>`;
+  }).join("");
+}
+
+function openLightbox(src, title, meta) {
+  const lightbox = document.getElementById("ui-lightbox");
+  if (!lightbox) return;
+
+  document.getElementById("ui-lightbox-img").src = src;
+  document.getElementById("ui-lightbox-title").textContent = title || "";
+  document.getElementById("ui-lightbox-meta").textContent = meta || "";
+
+  lightbox.classList.add("is-open");
+  document.body.style.overflow = "hidden";
+}
+
+function closeLightbox(event) {
+  const lightbox = document.getElementById("ui-lightbox");
+  if (!lightbox) return;
+
+  if (!event || event.target.id === "ui-lightbox" || event.target.closest(".ui-lightbox-close")) {
+    lightbox.classList.remove("is-open");
+    document.body.style.overflow = "auto";
+  }
+}
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     const modal = document.getElementById("project-modal");
     if (modal && modal.style.display === "flex") closeProjectModal();
   }
+  const lightbox = document.getElementById("ui-lightbox");
+if (lightbox && lightbox.classList.contains("is-open")) closeLightbox();
 });
 
 document.addEventListener("DOMContentLoaded", () => {
