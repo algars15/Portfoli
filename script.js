@@ -532,6 +532,13 @@ const uiStudies = [
     tool: "Photoshop",
     title: { en: "MAYAN SLASH UI", ca: "MAYAN SLASH UI", es: "MAYAN SLASH UI" },
     desc: { en: "Photoshop · Menu design", ca: "Photoshop · Disseny de menú", es: "Photoshop · Diseño de menú" }
+  },
+  {
+    id: "PARAULES MÀGIQUES UI",
+    img: "img/PM/hifi.png",
+    tool: "Photoshop",
+    title: { en: "PARAULES MÀGIQUES UI", ca: "PARAULES MÀGIQUES UI", es: "PARAULES MÀGIQUES UI" },
+    desc: { en: "Photoshop · Menu design", ca: "Photoshop · Disseny de menú", es: "Photoshop · Diseño de menú" }
   }
  
 ];
